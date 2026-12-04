@@ -1,0 +1,387 @@
+<meta charset="utf-8">
+<title>Mapa político del Magdalena</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: the political desk of a regional paper, for a campaign team
+   IDEA the election-special map spread: one map, the desk's notes on each town beside it
+   PICTURE choropleth of the 30 municipios, Tenerife outlined in ink; colour = how each mayor won, or one party's footprint
+   COLOUR white ground, ink #14110f, ultramarine #1d2bd8 for links and focus, data blue/orange/aqua; night #0d0e18
+   TYPE Spectral 600 display + Inter text
+   LAYOUT laptop: finding across the top with figures at right, map left, municipio panel right; phone: title, map, panel */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--ink2:light-dark(#5b5d69,#a4a6b5);--rule:light-dark(#e2e3ea,#262838);--panel:light-dark(#f4f5f9,#141626);--accent:light-dark(#1d2bd8,#97a0ff);--c1:light-dark(#257de0,#338ced);--c2:light-dark(#f47230,#e76624);--c3:light-dark(#00b894,#00a888);--o1:light-dark(#1b64be,#84b9f3);--o2:light-dark(#84b9f3,#1757ac);--none:light-dark(#e7e7e7,#303030)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+a{color:var(--accent);text-underline-offset:2px}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4.2vw,50px);max-width:20ch}
+h2{font-size:clamp(24px,2.6vw,30px);margin-bottom:12px}
+h3{font-size:20px;margin:18px 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding-block:clamp(24px,3.4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.head{padding-bottom:12px}
+.top{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:20px 56px;align-items:end}
+.lead{color:var(--ink2);font-size:17px;margin-top:14px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0;border-top:1px solid var(--ink)}
+.figs div{padding:10px 12px 12px 0;border-bottom:1px solid var(--rule)}
+.figs dt{font-size:13px;color:var(--ink2);order:2}
+.figs dd{margin:0;font:600 clamp(28px,3vw,38px)/1.1 Spectral,Georgia,serif;font-variant-numeric:tabular-nums}
+.figs dd small{font:500 14px Inter,sans-serif;color:var(--ink2);margin-left:4px}
+.main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px 48px;padding-top:8px}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:10px}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:999px;padding:3px}
+.seg button{font:500 15px Inter,sans-serif;color:var(--ink);background:none;border:0;border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:hover:not([aria-pressed=true]){background:var(--panel)}
+select{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--ink2);border-radius:8px;padding:8px 10px;min-height:42px;max-width:100%}
+button:focus-visible,select:focus-visible,a:focus-visible,path:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;min-height:24px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.sw{width:14px;height:14px;border-radius:3px;flex:none}
+.hatch{background:repeating-linear-gradient(45deg,var(--h) 0 3px,color-mix(in srgb,var(--h) 50%,var(--bg)) 3px 5px)}
+.hatchdd{background:repeating-linear-gradient(45deg,var(--none) 0 3px,color-mix(in srgb,var(--ink2) 50%,var(--none)) 3px 5px)}
+.fig{position:relative;height:clamp(500px,calc(100vh - 270px),720px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig path.m{stroke:var(--bg);stroke-width:1;stroke-linejoin:round;cursor:pointer;outline:none}
+.loading{position:absolute;inset:40% 0 auto;text-align:center;color:var(--ink2);font-size:15px;margin:0 auto}
+.tip{position:absolute;pointer-events:none;background:var(--bg);color:var(--ink);border:1px solid var(--ink2);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.4;max-width:250px;box-shadow:0 2px 8px rgb(0 0 0/.12);z-index:2}
+.tip strong{display:block;font-size:15px}
+.tip em{font-style:normal;color:var(--ink2)}
+svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.selline{font-size:15px;color:var(--ink2);margin-top:8px}
+.side{display:flex;flex-direction:column;gap:22px}
+.panel{background:var(--panel);border-radius:12px;padding:20px 22px}
+.panel h2{font-size:clamp(28px,3vw,36px);margin:0}
+.panel .sub{color:var(--ink2);font-size:14px;margin:4px 0 14px}
+.kv{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;margin:0;font-size:15px}
+.kv dt{color:var(--ink2)}
+.kv dd{margin:0}
+.race{margin:14px 0 6px;display:grid;gap:8px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font-size:14px}
+.row .v{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.track{grid-column:1/-1;height:8px;background:color-mix(in srgb,var(--ink2) 14%,transparent);border-radius:4px;overflow:hidden}
+.track i{display:block;height:100%;border-radius:0 4px 4px 0}
+.gap{font-size:14px;color:var(--ink2);margin:6px 0 0}
+.flag{font-size:14px;border-left:3px solid var(--ink);padding:4px 0 4px 10px;margin:12px 0 0}
+.tally h2{margin-bottom:4px}
+.note{color:var(--ink2);font-size:14px}
+.prow{display:grid;grid-template-columns:minmax(9em,13em) minmax(0,1fr) 4.2em;align-items:center;gap:12px;width:100%;text-align:left;font:15px Inter,sans-serif;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--rule);padding:9px 6px;cursor:pointer}
+.prow:hover{background:var(--panel)}
+.prow[aria-pressed=true]{background:var(--panel);box-shadow:inset 3px 0 0 var(--ink)}
+.prow .pn{overflow-wrap:anywhere}
+.prow .pb{display:flex;gap:2px;height:12px}
+.prow .pb i{height:100%;border-radius:2px}
+.prow .pc{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap;color:var(--ink2)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:600;color:var(--ink2);border-bottom:1px solid var(--ink);padding:8px 10px 8px 0;vertical-align:bottom}
+td{border-bottom:1px solid var(--rule);padding:9px 10px 9px 0;vertical-align:top}
+td.nov{font-size:13px;color:var(--ink2);min-width:16em}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+tr.grp td{font:600 15px Spectral,Georgia,serif;padding-top:18px;border-bottom:1px solid var(--ink2)}
+tr.ten td{background:var(--panel)}
+tr.ten td:first-child{box-shadow:inset 3px 0 0 var(--ink)}
+.key{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:baseline}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 48px}
+.cols>section{border-top:1px solid var(--ink);padding-top:14px}
+.cols ul{margin:0 0 12px;padding-left:20px}
+.cols li{margin-bottom:6px}
+.src{font-size:14px;color:var(--ink2)}
+.src li{margin-bottom:4px;overflow-wrap:anywhere}
+@media(max-width:899px){.top,.cols{grid-template-columns:minmax(0,1fr)}.main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 28px}}
+@media(max-width:699px){.main{grid-template-columns:minmax(0,1fr)}.fig{height:min(128vw,600px)}.figs dd{font-size:26px}.figs div{padding:8px 10px 8px 0}.head{padding-top:20px}h1{font-size:30px}.lead{font-size:16px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--ink2);text-align:left}.stack tr.grp td::before{content:none}.stack td.n{justify-content:space-between}.prow{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 3.6em}}
+</style>
+
+<header class="band head"><div class="wrap top">
+  <div>
+    <h1 id="finding">__FINDING__</h1>
+    <p class="lead">__LEAD__</p>
+  </div>
+  <dl class="figs" id="figs"></dl>
+</div></header>
+
+<main class="band" style="padding-top:8px"><div class="wrap main">
+  <section class="mapcol" aria-label="Mapa de alcaldías">
+    <div class="fig" id="fig">
+      <svg id="map" role="group" aria-label="Mapa de los 30 municipios del Magdalena"></svg>
+      <p class="loading" id="loading">Cargando límites municipales…</p>
+      <div class="tip" id="tip" hidden></div>
+    </div>
+    <p class="selline" id="selline">Toca o pasa el cursor sobre un municipio para ver su alcalde. Tenerife está delineado.</p>
+  </section>
+  <aside class="side">
+    <div>
+      <div class="ctrl">
+        <div class="seg" role="group" aria-label="Qué muestra el mapa">
+          <button type="button" id="v-como" aria-pressed="true">Cómo ganaron</button>
+          <button type="button" id="v-part" aria-pressed="false">Por partido</button>
+        </div>
+        <label for="psel" id="plab" hidden><span class="note" style="margin-right:6px">Partido</span><select id="psel"></select></label>
+      </div>
+      <div class="legend" id="legend"></div>
+    </div>
+    <article class="panel" id="panel" aria-live="polite"></article>
+    <section class="tally">
+      <h2>Partidos en las alcaldías</h2>
+      <p class="note">Barra oscura: alcaldes con aval propio del partido. Barra clara: alcaldes de coaliciones donde el partido participó. Toca un partido para verlo en el mapa.</p>
+      <div id="tally"></div>
+      <p class="note" id="tnote" style="margin-top:10px"></p>
+    </section>
+  </aside>
+</div></main>
+
+<section class="band" aria-labelledby="t-tabla"><div class="wrap">
+  <h2 id="t-tabla">Las 30 alcaldías, municipio por municipio</h2>
+  <p class="note">Porcentajes del preconteo de la Registraduría (29 de octubre de 2023), salvo que se indique otra cosa. La columna «Novedades» recoge nulidades, elecciones atípicas y cambios de alcalde hasta diciembre de 2026.</p>
+  <div class="scroll"><table class="stack" id="tabla">
+    <thead><tr><th>Municipio</th><th>Alcalde 2024-2027</th><th>Cómo ganó (aval 2023)</th><th style="text-align:right">% 2023</th><th>Segundo lugar</th><th>Novedades</th><th>Fuente</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+</div></section>
+
+__SECCIONES__
+
+<script>
+{
+const D = __DATA__;
+const M = D.munis;
+const byName = Object.fromEntries(M.map(r => [r.m, r]));
+const TIPO = {
+  partido: { label: 'Aval de un solo partido', short: 'Aval de un solo partido', c: '--c1' },
+  coalicion: { label: 'Coalición o coaval de partidos', short: 'Coalición o coaval', c: '--c2', hatch: 'h-c2' },
+  firmas: { label: 'Solo firmas (grupo significativo de ciudadanos)', short: 'Solo firmas', c: '--c3' },
+  duda: { label: 'Forma de aval por confirmar', short: 'Por confirmar', c: '--none', hatch: 'h-dd' }
+};
+const sw = (node, t) => { if (TIPO[t].hatch) { node.classList.add(t === 'duda' ? 'hatchdd' : 'hatch'); node.style.setProperty('--h', 'var(' + TIPO[t].c + ')'); } else node.style.background = 'var(' + TIPO[t].c + ')'; return node; };
+const subName = s => s === 'Santa Marta' ? 'Distrito de Santa Marta' : 'Subregión ' + s;
+const fmt = (n, d = 1) => (n == null || isNaN(n)) ? '—' : Number(n).toLocaleString('es-CO', { minimumFractionDigits: d, maximumFractionDigits: d });
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const $ = id => document.getElementById(id);
+const fig = $('fig'), svg = $('map'), tip = $('tip'), panel = $('panel');
+
+const P = {};
+for (const r of M) {
+  const pa = r.ahora || r.partido;
+  if (r.tipo === 'partido' && pa) (P[pa] ??= { n: pa, prop: [], coal: [] }).prop.push(r.m);
+  if (r.tipo === 'coalicion') for (const p of r.coal) (P[p] ??= { n: p, prop: [], coal: [] }).coal.push(r.m);
+}
+const parties = Object.values(P).sort((a, b) => (b.prop.length + b.coal.length) - (a.prop.length + a.coal.length) || b.prop.length - a.prop.length || a.n.localeCompare(b.n, 'es'));
+const count = t => M.filter(r => r.tipo === t).length;
+let view = 'como', party = parties[0] ? parties[0].n : null, sel = 'Tenerife', feats = [], B = null, hoverM = null;
+
+function fillOf(r) {
+  if (!r) return 'var(--none)';
+  if (view === 'como') return TIPO[r.tipo].hatch ? 'url(#' + TIPO[r.tipo].hatch + ')' : 'var(' + TIPO[r.tipo].c + ')';
+  const p = P[party];
+  if (!p) return 'var(--none)';
+  if (p.prop.includes(r.m)) return 'var(--o1)';
+  if (p.coal.includes(r.m)) return 'url(#h-o2)';
+  return 'var(--none)';
+}
+
+function figs() {
+  const [p1, p2] = parties;
+  const tot = p => p ? p.prop.length + p.coal.length : 0;
+  const desc = p => p ? p.n + ': ' + p.prop.length + ' con aval propio' + (p.coal.length ? ' y ' + p.coal.length + ' en coalición' : '') : '';
+  const items = [
+    [count('partido'), 'de 30', 'alcaldes ganaron con el aval de un solo partido'],
+    [M.length - count('partido'), '', 'con coaliciones, coavales o firmas (' + count('duda') + ' por confirmar)'],
+    [tot(p1), '', desc(p1)],
+    [tot(p2), '', desc(p2)]
+  ];
+  const dl = $('figs'); dl.replaceChildren();
+  for (const [n, s, t] of items) {
+    const d = el('div'); const dd = el('dd', null, String(n)); if (s) dd.append(el('small', null, s));
+    d.append(dd, el('dt', null, t)); dl.append(d);
+  }
+}
+
+function legend() {
+  const lg = $('legend'); lg.replaceChildren();
+  const add = (cv, hatch, text) => { const s = el('span'); const w = el('i', 'sw' + (hatch ? ' hatch' : '')); if (hatch) w.style.setProperty('--h', 'var(' + cv + ')'); else w.style.background = 'var(' + cv + ')'; s.append(w, document.createTextNode(text)); lg.append(s); };
+  if (view === 'como') { for (const t in TIPO) { const s = el('span'); s.append(sw(el('i', 'sw'), t), document.createTextNode(TIPO[t].short + ' (' + count(t) + ')')); lg.append(s); } return; }
+  const p = P[party]; if (!p) return;
+  add('--o1', false, 'Aval propio de ' + p.n + ' (' + p.prop.length + ')');
+  add('--o2', true, 'En coalición (' + p.coal.length + ')');
+  add('--none', false, 'Sin ese partido (' + (M.length - p.prop.length - p.coal.length) + ')');
+}
+
+function prep(fs) {
+  const k = Math.cos(10.14 * Math.PI / 180);
+  feats = fs.map(f => {
+    const g = f.geometry; const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+    return { m: f.properties.municipio, rings: polys.flat().map(ring => ring.map(([lo, la]) => [lo * k, -la])) };
+  });
+  B = { x0: Infinity, x1: -Infinity, y0: Infinity, y1: -Infinity };
+  for (const f of feats) for (const r of f.rings) for (const [x, y] of r) { B.x0 = Math.min(B.x0, x); B.x1 = Math.max(B.x1, x); B.y0 = Math.min(B.y0, y); B.y1 = Math.max(B.y1, y); }
+  B.k = k;
+}
+
+function draw() {
+  const W = fig.clientWidth, H = fig.clientHeight;
+  if (!W || !H || !feats.length) return;
+  const L = 86, R = 10, T = 10, Bm = 10;
+  const s = Math.min((W - L - R) / (B.x1 - B.x0), (H - T - Bm) / (B.y1 - B.y0));
+  const ox = L + ((W - L - R) - (B.x1 - B.x0) * s) / 2 - B.x0 * s, oy = T + ((H - T - Bm) - (B.y1 - B.y0) * s) / 2 - B.y0 * s;
+  const X = x => x * s + ox, Y = y => y * s + oy;
+  for (const f of feats) f.d = f.rings.map(r => 'M' + r.map(([x, y]) => X(x).toFixed(1) + ' ' + Y(y).toFixed(1)).join('L') + 'Z').join('');
+  const lab = m => { const r = byName[m]; return r ? m + ': ' + r.alc + ', ' + r.aval : m; };
+  const westAt = lat => { let mx = Infinity; for (const f of feats) for (const r of f.rings) for (const [x, y] of r) if (Math.abs(-y - lat) < 0.05 && x < mx) mx = x; return X(mx); };
+  const ten = feats.find(f => f.m === 'Tenerife');
+  let tl = '';
+  if (ten) {
+    let wx = Infinity, wy = 0, sy = 0, n = 0;
+    for (const [x, y] of ten.rings[0]) { if (x < wx) { wx = x; wy = y; } sy += y; n++; }
+    const px = X(wx), py = Y(wy), cy = Y(sy / n);
+    tl = '<line x1="' + (px - 30).toFixed(1) + '" y1="' + cy.toFixed(1) + '" x2="' + (px - 2).toFixed(1) + '" y2="' + py.toFixed(1) + '" stroke="var(--ink)" stroke-width="1"/>' +
+      '<text x="' + (px - 34).toFixed(1) + '" y="' + (cy + 5).toFixed(1) + '" text-anchor="end" font-size="15" font-weight="600" fill="var(--ink)">Tenerife</text>';
+  }
+  const rx = westAt(10.56) - 10, ry = Y(-10.56);
+  const sea = '<text x="' + X(-74.82 * B.k).toFixed(1) + '" y="' + Y(-11.27).toFixed(1) + '" font-size="13" font-style="italic" fill="var(--ink2)">Mar Caribe</text>' +
+    '<text transform="translate(' + rx.toFixed(1) + ' ' + ry.toFixed(1) + ') rotate(-90)" text-anchor="middle" font-size="13" font-style="italic" fill="var(--ink2)">Río Magdalena</text>';
+  const defs = '<defs>' + [['h-c2', '--c2', '--bg', '.5'], ['h-o2', '--o2', '--bg', '.5'], ['h-dd', '--none', '--ink2', '.45']].map(([id, c, l, o]) => '<pattern id="' + id + '" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)"><rect width="5" height="5" style="fill:var(' + c + ')"/><rect width="1.6" height="5" style="fill:var(' + l + ')" opacity="' + o + '"/></pattern>').join('') + '</defs>';
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+  svg.innerHTML = defs + '<g id="g">' + feats.map(f => '<path class="m" fill-rule="evenodd" d="' + f.d + '" data-m="' + esc(f.m) + '" tabindex="0" role="button" aria-label="' + esc(lab(f.m)) + '" style="fill:' + fillOf(byName[f.m]) + '"/>').join('') + '</g>' +
+    '<path id="hl" fill="none" stroke="var(--ink)" stroke-width="1.5" pointer-events="none"/>' +
+    '<path id="selp" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round" pointer-events="none"/>' +
+    (ten ? '<path fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round" pointer-events="none" d="' + ten.d + '"/>' : '') + tl + sea;
+  outline();
+}
+
+function recolor() { for (const p of svg.querySelectorAll('path.m')) p.style.fill = fillOf(byName[p.dataset.m]); }
+function outline() { const f = feats.find(x => x.m === sel); const p = $('selp'); if (p) p.setAttribute('d', f ? f.d : ''); const h = $('hl'); if (h) { const g = feats.find(x => x.m === hoverM); h.setAttribute('d', g ? g.d : ''); } }
+
+function showTip(m, x, y) {
+  const r = byName[m]; if (!r) return;
+  tip.replaceChildren(el('strong', null, m), el('span', null, r.alc), el('br'), el('em', null, r.aval + (r.pct != null ? ': ' + fmt(r.pct) + ' %' : '')));
+  tip.hidden = false;
+  const W = fig.clientWidth, tw = tip.offsetWidth, th = tip.offsetHeight;
+  tip.style.left = Math.max(4, Math.min(W - tw - 4, x + 14)) + 'px';
+  tip.style.top = Math.max(4, y - th - 12) + 'px';
+}
+function hideTip() { tip.hidden = true; hoverM = null; outline(); }
+
+function bar(name, pct, cv, hatch) {
+  const row = el('div', 'row'); row.append(el('span', null, name), el('span', 'v', pct != null ? fmt(pct) + ' %' : 's. d.'));
+  const t = el('div', 'track'); const i = el('i'); i.style.width = Math.max(0, Math.min(100, pct || 0)) + '%';
+  if (hatch) { i.className = 'hatch'; i.style.setProperty('--h', 'var(' + cv + ')'); } else i.style.background = 'var(' + cv + ')';
+  t.append(i); row.append(t); return row;
+}
+
+function renderPanel() {
+  const r = byName[sel]; panel.replaceChildren(); if (!r) return;
+  panel.append(el('h2', null, r.m), el('p', 'sub', subName(r.sub) + (r.m === 'Tenerife' ? '. Municipio de la candidatura' : '')));
+  const kv = el('dl', 'kv');
+  const add = (k, v) => { if (v) kv.append(el('dt', null, k), el('dd', null, v)); };
+  add('Alcalde electo', r.alc);
+  add('Cómo ganó', TIPO[r.tipo].label);
+  add('Aval 2023', r.aval);
+  if (r.tipo === 'coalicion') add('Partidos confirmados', r.coal.length ? r.coal.join(', ') : 'ninguno');
+  if (r.coalTxt && (r.tipo !== 'partido' || r.coalTxt.includes(';'))) add('Según las fuentes', r.coalTxt);
+  if (r.ahora && r.ahora !== r.partido) add('Aval actual', r.ahora + ', desde la elección atípica de 2026');
+  if (r.enEj && r.enEj !== r.alc) add('En ejercicio', r.enEj + (r.enEjAval ? ' (' + r.enEjAval + ')' : ''));
+  panel.append(kv);
+  const race = el('div', 'race');
+  race.append(bar(r.alc, r.pct, r.tipo === 'duda' ? '--ink2' : TIPO[r.tipo].c, r.tipo === 'coalicion'));
+  if (r.seg) race.append(bar(r.seg + (r.segAval ? ' (' + r.segAval + ')' : ''), r.segPct, '--ink2', false));
+  panel.append(race);
+  if (r.pct != null && r.segPct != null) panel.append(el('p', 'gap', 'Diferencia: ' + fmt(r.pct - r.segPct) + ' puntos en el preconteo de 2023.'));
+  if (r.cambios) panel.append(el('p', 'flag', r.cambios));
+  const f = el('p', 'gap'); f.append(document.createTextNode((r.estado ? 'Verificación: ' + r.estado + '. ' : '')));
+  if (r.url) { const a = el('a', null, 'Fuente'); a.href = r.url; a.rel = 'noopener'; a.target = '_blank'; f.append(a); }
+  panel.append(f);
+  $('selline').textContent = r.m + ': ' + r.alc + ' (' + r.aval + ')' + (r.pct != null ? ', ' + fmt(r.pct) + ' % en 2023.' : '.');
+}
+
+function renderTally() {
+  const box = $('tally'); box.replaceChildren();
+  const max = Math.max(1, ...parties.map(p => p.prop.length + p.coal.length));
+  for (const p of parties) {
+    const b = el('button', 'prow'); b.type = 'button'; b.setAttribute('aria-pressed', String(view === 'part' && party === p.n));
+    const pb = el('span', 'pb');
+    if (p.prop.length) { const i = el('i'); i.style.width = (p.prop.length / max * 100) + '%'; i.style.background = 'var(--o1)'; pb.append(i); }
+    if (p.coal.length) { const i = el('i', 'hatch'); i.style.width = (p.coal.length / max * 100) + '%'; i.style.setProperty('--h', 'var(--o2)'); pb.append(i); }
+    b.append(el('span', 'pn', p.n), pb, el('span', 'pc', p.prop.length + (p.coal.length ? ' + ' + p.coal.length : '')));
+    b.setAttribute('aria-label', p.n + ': ' + p.prop.length + ' con aval propio, ' + p.coal.length + ' en coalición');
+    b.addEventListener('click', () => { party = p.n; setView('part'); document.getElementById('fig').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+    box.append(b);
+  }
+  const fi = M.filter(r => r.tipo === 'firmas').map(r => r.m), du = M.filter(r => r.tipo === 'duda').map(r => r.m);
+  $('tnote').textContent = 'Cuenta el aval del alcalde en ejercicio en diciembre de 2026 (en Sitionuevo, el de la atípica de abril de 2026). En coaliciones solo cuentan los partidos confirmados por alguna fuente distinta de Wikipedia. Sin partido: ' + fi.join(' y ') + ' (solo firmas). Por confirmar: ' + du.join(' y ') + ', donde las fuentes se contradicen.';
+}
+
+function renderTable() {
+  const tb = document.querySelector('#tabla tbody'); tb.replaceChildren();
+  const subs = [...new Set(M.map(r => r.sub))];
+  const heads = ['Municipio', 'Alcalde 2024-2027', 'Cómo ganó', '% 2023', 'Segundo lugar', 'Novedades', 'Fuente'];
+  for (const sname of subs) {
+    const g = el('tr', 'grp'); const gc = el('td', null, subName(sname)); gc.colSpan = 7; g.append(gc); tb.append(g);
+    for (const r of M.filter(x => x.sub === sname)) {
+      const tr = el('tr', r.m === 'Tenerife' ? 'ten' : null);
+      const k = sw(el('i', 'key'), r.tipo);
+      const c2 = el('td'); c2.append(k, document.createTextNode(r.aval));
+      const src = el('td'); if (r.url) { const a = el('a', null, 'ver'); a.href = r.url; a.rel = 'noopener'; a.target = '_blank'; src.append(a); }
+      const cells = [el('td', null, r.m), el('td', null, r.enEj && r.enEj !== r.alc ? r.alc + ' (en ejercicio: ' + r.enEj + ')' : r.alc), c2, el('td', 'n', r.pct != null ? fmt(r.pct) + ' %' : '—'), el('td', null, r.seg ? r.seg + (r.segAval ? ' (' + r.segAval + ')' : '') + (r.segPct != null ? ', ' + fmt(r.segPct) + ' %' : '') : '—'), el('td', 'nov', r.cambios || '—'), src];
+      cells.forEach((c, i) => { c.dataset.l = heads[i]; tr.append(c); });
+      tb.append(tr);
+    }
+  }
+}
+
+function setView(v) {
+  view = v;
+  $('v-como').setAttribute('aria-pressed', String(v === 'como'));
+  $('v-part').setAttribute('aria-pressed', String(v === 'part'));
+  $('plab').hidden = v !== 'part';
+  $('psel').value = party || '';
+  legend(); recolor(); renderTally();
+}
+
+function select(m) { if (!byName[m]) return; sel = m; outline(); renderPanel(); }
+
+$('psel').append(...parties.map(p => { const o = el('option', null, p.n + ' (' + p.prop.length + (p.coal.length ? ' + ' + p.coal.length : '') + ')'); o.value = p.n; return o; }));
+$('psel').addEventListener('change', e => { party = e.target.value; setView('part'); });
+$('v-como').addEventListener('click', () => setView('como'));
+$('v-part').addEventListener('click', () => setView('part'));
+svg.addEventListener('pointermove', e => {
+  const t = e.target.closest('path.m'); if (!t || e.pointerType !== 'mouse') { if (!t) hideTip(); return; }
+  const rc = fig.getBoundingClientRect(); hoverM = t.dataset.m; outline(); showTip(hoverM, e.clientX - rc.left, e.clientY - rc.top);
+});
+svg.addEventListener('pointerleave', hideTip);
+svg.addEventListener('click', e => { const t = e.target.closest('path.m'); if (t) select(t.dataset.m); });
+svg.addEventListener('focusin', e => {
+  const t = e.target.closest('path.m'); if (!t) return;
+  const bb = t.getBBox(); hoverM = t.dataset.m; outline(); showTip(hoverM, bb.x + bb.width / 2, bb.y + 8);
+});
+svg.addEventListener('focusout', hideTip);
+svg.addEventListener('keydown', e => { const t = e.target.closest('path.m'); if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); select(t.dataset.m); } });
+
+figs(); legend(); renderPanel(); renderTally(); renderTable();
+
+(async () => {
+  const lo = $('loading');
+  try {
+    const res = await fetch('municipios.json');
+    if (!res.ok) throw new Error(res.status);
+    let txt;
+    if (res.body && res.body.getReader) {
+      const rd = res.body.getReader(); const chunks = []; let got = 0;
+      for (;;) { const { done, value } = await rd.read(); if (done) break; chunks.push(value); got += value.length; lo.textContent = 'Cargando límites municipales… ' + Math.round(got / 1024) + ' KB'; }
+      txt = await new Blob(chunks).text();
+    } else txt = await res.text();
+    prep(JSON.parse(txt));
+    lo.hidden = true;
+    const ro = new ResizeObserver(draw); ro.observe(fig);
+  } catch (err) {
+    lo.textContent = 'No se pudo cargar el mapa. La tabla de abajo tiene los mismos datos.';
+  }
+})();
+}
+</script>
