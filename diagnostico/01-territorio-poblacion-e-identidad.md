@@ -22,7 +22,7 @@ Documento elaborado con fuentes públicas (DANE, Agencia Nacional de Tierras, Al
 | Extensión | 49.178,02 ha (≈ 491,8 km²), cobertura del IGAC | 2024 | [1] |
 | Altitud y relieve | 20 m s. n. m.; mayormente plano, sin elevaciones de más de 150 m | 2024 | [1] |
 | Distancia a Santa Marta | 285 km por carretera (otras fuentes: 280 y 300 km) | 2024 | [1][6] |
-| Subregión | Centro del Magdalena | 2024 | [6] |
+| Subregión | Centro, según el Plan de Desarrollo y el Plan Departamental de Extensión Agropecuaria 2024-2027 de la Gobernación, que lo ubica junto a Ariguaní, Chivolo, Nueva Granada, Plato y Sabanas de San Ángel; otros documentos lo agrupan con los municipios ribereños (ver `electoral/mapa-politico-magdalena.md`) | 2024 | [6][36] |
 | Creación como municipio | Ordenanza 11 del 26 de junio de 1923, Asamblea del Magdalena | — | [1] |
 | Ordenamiento territorial | EOT, Acuerdo 004 de 2005 (horizonte 2004-2016), sin cartografía | 2024 | [1] |
 | Corregimientos | San Luis, Real del Obispo, Santa Inés, San Antonio, El Consuelo y El Juncal | 2024-2026 | [1][6][7] |
@@ -30,12 +30,12 @@ Documento elaborado con fuentes públicas (DANE, Agencia Nacional de Tierras, Al
 | Población proyectada | 14.547 (2027) y 14.706 (2031) | serie de jul-2025 | [3] |
 | Población de 18 años o más | 9.552 | 2027 | [4] |
 | Alcalde | Jorge Mercado Botero (2024-2027) | 2026 | [22] |
-| Próximas elecciones locales | 31 de octubre de 2027 (último domingo de octubre) | cálculo con la ley | [11] |
+| Próximas elecciones locales | Domingo 31 de octubre de 2027; inscripción de candidatos del 30 de junio al 31 de julio de 2027 | Res. 12338 de 2026 de la Registraduría | [11][35] |
 | Bien de Interés Cultural nacional | Templo Parroquial de San Sebastián y sus bienes muebles (Decreto 1912 de 1995) | 2025 | [14] |
 
 ## Ubicación y accesibilidad
 
-**Localización.** Tenerife está en la subregión centro del Magdalena; el río Magdalena es su borde occidental y en la otra orilla está el departamento de Bolívar [6].
+**Localización.** Tenerife está en la subregión Centro del Magdalena, según el Plan de Desarrollo [6] y el Plan Departamental de Extensión Agropecuaria 2024-2027 de la Gobernación, que lo ubica junto a Ariguaní, Chivolo, Nueva Granada, Plato y Sabanas de San Ángel, y no en la del Río [36]; otros documentos lo agrupan con los municipios ribereños (ver `electoral/mapa-politico-magdalena.md`). El río Magdalena es su borde occidental y en la otra orilla está el departamento de Bolívar [6].
 
 **Límites.** Las dos descripciones oficiales disponibles no coinciden del todo:
 
@@ -64,7 +64,7 @@ Según diagnósticos del IGAC de 2020 recogidos por la ANT, los límites con Zam
 ## Riesgo de desastres
 
 - **Historial:** inundaciones en 2010, 2011 y 2021, sequía fuerte en 2012, la ciénaga de Zura seca en 2014, la calzada a Real del Obispo perdida en 2018 y un vendaval en la cabecera en 2019 [6].
-- **Inundaciones y vendavales:** el pico de inundaciones es en octubre y noviembre. En San Luis siguen en riesgo más de 600 familias ribereñas, pese a la reubicación de 130 por la UNGRD en 2022, y en Real del Obispo se inunda la parte baja [1]. En la cabecera, los barrios más expuestos son San Isidro, 18 de Febrero, Simón Bolívar y La Concepción; los vendavales van de mayo a noviembre [6].
+- **Inundaciones y vendavales:** el pico de inundaciones es en octubre y noviembre. En San Luis siguen en riesgo más de 600 familias ribereñas, pese a la reubicación de 130 que el POSPR atribuye a la UNGRD en 2022 (dato pendiente de verificación: no figura en el consolidado de la UNGRD de ese año; ver `diagnostico/03-economia-ambiente-y-seguridad.md`), y en Real del Obispo se inunda la parte baja [1]. En la cabecera, los barrios más expuestos son San Isidro, 18 de Febrero, Simón Bolívar y La Concepción; los vendavales van de mayo a noviembre [6].
 - **Calamidad pública:** el Decreto 076 del 26 de agosto de 2026 la declaró por vendavales y lluvias (viviendas destechadas y vías terciarias colapsadas en la cabecera y los seis corregimientos), por un brote de dengue y para prepararse ante El Niño [7].
 
 ## División político-administrativa
@@ -123,7 +123,7 @@ El Sisbén (14.335 personas en agosto de 2024) es un registro administrativo, no
 | 14 a 28 años | 24,9 % | 26,5 % (3.856) | 25,8 % |
 | 18 años o más | 60,5 % | 65,7 % (9.552) | 67,9 % (9.979) |
 
-La columna de 2018 es la base de las proyecciones (13.233 habitantes), no el conteo censal [3]. De las 9.552 personas de 18 años o más en 2027, 4.727 vivirán en la cabecera y 4.825 en la zona rural; 5.064 serán hombres y 4.488 mujeres, y 2.723 tendrán entre 18 y 28 años [4]. El censo electoral lo publica la Registraduría.
+La columna de 2018 es la base de las proyecciones (13.233 habitantes), no el conteo censal [3]. De las 9.552 personas de 18 años o más en 2027, 4.727 vivirán en la cabecera y 4.825 en la zona rural; 5.064 serán hombres y 4.488 mujeres, y 2.723 tendrán entre 18 y 28 años [4]. El censo electoral lo publica la Registraduría: en las presidenciales de mayo y junio de 2026 había 12.231 habilitados, un 29,5 % más que los 9.446 adultos que el DANE proyecta para 2026 (cálculo propio; ver `electoral/historia-electoral.md`), y el de 2027 se publicará el 31 de julio de 2027 [35].
 
 **Pertenencia étnica y migración.** Sobre la base censal ajustada de 2018, el DANE estima 610 personas negras, afrocolombianas, raizales o palenqueras (4,6 %), 10 indígenas y 12.616 sin pertenencia étnica; son estimaciones, no conteos de autorreconocimiento [5]. Con datos de Migración Colombia a agosto de 2023, había 83 migrantes venezolanos, el puesto 25 entre los 30 municipios del Magdalena [27].
 
@@ -165,7 +165,7 @@ La columna de 2018 es la base de las proyecciones (13.233 habitantes), no el con
 *Esta sección interpreta los datos anteriores; no añade hechos nuevos.*
 
 1. **La elección cae en temporada de lluvias.** El 31 de octubre de 2027 coincide con el pico de inundaciones y con los meses en que los caminos de El Consuelo están intransitables. El trabajo rural rinde más entre enero y mayo de 2027; para el día de la elección habrá que prever transporte desde las veredas lejanas, incluido el fluvial.
-2. **Una sola cifra de población.** Conviene usar la serie DANE de julio de 2025 (14.547 habitantes en 2027); las cifras del POSPR y del Plan de Desarrollo inflan la población y desajustan los indicadores por habitante. El potencial de votos se mide con el censo electoral, no con los 9.552 adultos proyectados.
+2. **Una sola cifra de población.** Conviene usar la serie DANE de julio de 2025 (14.547 habitantes en 2027); las cifras del POSPR y del Plan de Desarrollo inflan la población y desajustan los indicadores por habitante. El potencial de votos se mide con el censo electoral, no con los 9.552 adultos proyectados: en las presidenciales de 2026 había 12.231 habilitados, un 29,5 % más que los adultos proyectados para ese año, y el censo de 2027 se publicará el 31 de julio de 2027.
 3. **Lo rural pesa más, pero está concentrado.** Más de la mitad de la población vive fuera de la cabecera, y en 2018 siete de cada diez residentes rurales vivían en centros poblados. Una agenda por San Luis, Real del Obispo, Santa Inés y El Juncal llega a la mayoría rural; El Consuelo y San Antonio exigen visitas planeadas.
 4. **Hace falta un mapa propio.** Con dos listas de veredas distintas y el 64 % del Sisbén sin corregimiento, la campaña necesita su propio mapa de corregimientos, veredas y puestos de votación, validado con las juntas de acción comunal. Si la cabecera tuviera la población que el DANE proyecta para 2024 (6.976), unas 2.160 personas rurales del Sisbén quedarían sin corregimiento asignado (cálculo propio).
 5. **Agenda territorial concreta.** Hay respaldo documental para hablar de la vía Plato–Tenerife, la nueva vía a Real del Obispo, la erosión en El Boquete, las familias en riesgo en San Luis, el EOT vencido, el catastro de 2015 y los 1.197 predios informales. Las vías nacionales dependen del INVIAS: el alcalde gestiona y vigila, pero no ejecuta. Antes de prometer o criticar conviene revisar en SECOP el estado de cada obra.
@@ -193,20 +193,20 @@ La columna de 2018 es la base de las proyecciones (13.233 habitantes), no el con
 
 **Limitaciones del POSPR.** Es la fuente oficial más completa, pero arrastra errores de plantilla (una tabla de seguridad titulada «Juan de Acosta», menciones a «La Gloria», un año «1953»), usa la serie anterior del DANE y buena parte de su contenido es percepción comunitaria. Dice que los homicidios estuvieron «por debajo de la media nacional», pero 5 homicidios en 2023 equivalen a unos 35 por cada 100.000 habitantes (cálculo propio con la proyección DANE de 2023, de 14.254 habitantes), dato que hay que contrastar con la tasa nacional [1][3].
 
-**Pendiente de verificación independiente:** la reubicación de 130 familias por la UNGRD en 2022; una serie de homicidios y extorsión posterior a agosto de 2024 (Policía o Medicina Legal); la edición de 2024 del Festival del Pajarito; el calendario de la Registraduría para el 31 de octubre de 2027, y el estado en SECOP de la nueva contratación de Plato–Tenerife y de la licitación de Real del Obispo anunciada para mayo de 2026.
+**Pendiente de verificación independiente:** la reubicación de 130 familias por la UNGRD en 2022; los casos de homicidio y extorsión posteriores a agosto de 2024 según la Policía o Medicina Legal (TerriData ya da tasas de 2025: homicidio, 20,8 por 100.000 habitantes, y extorsión, 6,9; ver `diagnostico/03-economia-ambiente-y-seguridad.md`); la edición de 2024 del Festival del Pajarito, y el estado en SECOP de la nueva contratación de Plato–Tenerife y de la licitación de Real del Obispo anunciada para mayo de 2026. El calendario electoral ya no está pendiente: la Res. 12338 de 2026 de la Registraduría fija la elección el 31 de octubre de 2027 y la inscripción de candidatos del 30 de junio al 31 de julio de 2027 [35] (ver `legal/marco-legal-y-calendario-2027.md`).
 
 **Vacíos de información:** ficha municipal del censo de 2018 (viviendas y hogares), lista oficial de centros poblados del DANE, población por corregimiento de fuente censal, cifra actual de migrantes, distancias oficiales por carretera, acuerdo de símbolos municipales, texto de la Ordenanza 11 de 1923 e indicadores de TerriData. Del Plan de Desarrollo solo se revisaron los capítulos de territorio, cultura, movilidad y riesgo.
 
 ## Preguntas para el equipo de campaña
 
-1. ¿«Encho» es Edinson de Jesús Ledesma Marenco? No se encontró evidencia pública que lo confirme; hay que verificarlo antes de usarlo. Como pista, no como prueba: el Plan de Desarrollo 2024-2027 lista entre los concejales a «Edindon Ledesma», posible errata de Edinson [6].
+1. ¿En qué fecha renunció el candidato a la curul del Concejo, desde cuándo surtió efectos la renuncia y en qué fecha se aceptó? Según el equipo, hoy no es concejal, y ese es el dato que define si puede buscar el aval de otro partido (ver `candidato/preguntas-pendientes.md`, pregunta 1.1). La identidad ya está resuelta: el equipo de campaña confirmó el 3 de diciembre de 2026 que «Encho» es Edinson de Jesús Ledesma Marenco, con grafía oficial «Edinson»; en prensa, dos piezas de El Informador (8 de octubre de 2024 y 19 de septiembre de 2025) ya unían el apodo con su nombre (ver `candidato/perfil-publico.md`), y el «Edindon Ledesma» que el Plan de Desarrollo 2024-2027 lista entre los concejales es una errata de Edinson [6].
 2. ¿Qué arraigo tiene el candidato en cada corregimiento y en la cabecera, y con qué líderes de juntas de acción comunal cuenta?
 3. ¿Qué división territorial usará la campaña: las 19 veredas de la ANT o las 24 del Plan de Desarrollo?
 4. ¿Qué propondrá frente al EOT de 2005, al catastro de 2015 y a la formalización de los 1.197 predios informales?
 5. ¿Hay símbolos adoptados por el Concejo y fechas oficiales de la fundación y del combate de 1820? ¿Se usarán los títulos históricos y la bandera cuadrilonga?
 6. ¿Cuántas personas viven realmente en El Consuelo y San Antonio? El Sisbén registra 32 y 62, aunque El Consuelo abarca más de la cuarta parte del territorio.
 7. ¿Cómo participará el candidato en las fiestas de San Sebastián (19 al 23 de enero), la Semana Santa (21 al 28 de marzo de 2027) y otros actos religiosos u oficiales?
-8. ¿Cómo llegarán a votar el 31 de octubre de 2027 los habitantes de las veredas que se inundan? Hay que cruzar este mapa con los puestos de votación y confirmar la fecha con la Registraduría.
+8. ¿Cómo llegarán a votar el 31 de octubre de 2027 los habitantes de las veredas que se inundan? Hay que cruzar este mapa con los puestos de votación.
 9. ¿En qué estado están hoy, en SECOP y en terreno, la licitación de la vía a Real del Obispo y el nuevo contratista de Plato–Tenerife?
 10. ¿Hay un censo actualizado de familias en riesgo de inundación en San Luis y en los barrios San Isidro, 18 de Febrero, Simón Bolívar y La Concepción?
 11. ¿Qué relación tiene la campaña con el Consejo Comunitario de Tucurinca y qué posición tendrá sobre el hermanamiento con Canarias?
@@ -247,3 +247,5 @@ La columna de 2018 es la base de las proyecciones (13.233 habitantes), no el con
 32. Alcaldía de Tenerife. «En el marco de la misión en Tenerife, Islas Canarias…» (16-abr-2026). <https://tenerifemagdalena.micolombiadigital.gov.co/api/v1/contents/en-el-marco-de-la-mision-en-tenerife-islas-canarias>
 33. Wikipedia en español. «Departamento de Tenerife» (cita a Alarcón Meneses, 1995; consultado el 3-dic-2026). <https://es.wikipedia.org/wiki/Departamento_de_Tenerife>
 34. Wikipedia en español. «Zapayán» (consultado el 3-dic-2026). <https://es.wikipedia.org/wiki/Zapay%C3%A1n>
+35. Registraduría Nacional del Estado Civil. Resolución 12338 de 2026, calendario de las elecciones de autoridades territoriales del 31 de octubre de 2027 (28-oct-2026). Copia escaneada alojada por Extrategia Medios, sin cotejar aún con el Diario Oficial 53672 (ver `legal/marco-legal-y-calendario-2027.md`). <https://extrategiamedios.com/wp-content/uploads/2026/10/PDF.-Resolucion-Registraduria-definio-el-calendario-electoral-de-2027.pdf>
+36. Gobernación del Magdalena, publicado por la Agencia de Desarrollo Rural. «Plan Departamental de Extensión Agropecuaria (PDEA) Magdalena 2024-2027», tabla 5, «Municipios por subregiones», p. 27 (oct-2024). <https://www.adr.gov.co/wp-content/uploads/2024/10/PDEA_Magdalena_2024.pdf>

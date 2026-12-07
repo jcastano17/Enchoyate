@@ -41,7 +41,7 @@ En 2027 Tenerife tendrá 14.547 habitantes, el 51,8 % fuera de la cabecera, y se
 | 6 | Riesgo | 14.239 ha susceptibles de inundación (43,44 % de los predios rurales espacializables); calamidad pública en 2024 y en 2026 | 2024-2026 | [9][20][21] |
 | 7 | Tierra y ordenamiento | 1.197 de 2.957 predios rurales con presunta informalidad; catastro de 2015; Esquema de Ordenamiento Territorial (EOT) de 2005, vencido en 2016 | 2024 | [9] |
 | 8 | Ingresos y producción | 92,4 % de hogares con trabajo informal; 1,79 % de unidades productivas con asistencia técnica; el agro recibió el 1,0 % de la inversión | 2018; 2014; 2025 | [16][5][22] |
-| 9 | Aislamiento | Vía a Plato inconclusa; unos 180 km de vías terciarias por mejorar; 2,63 accesos de internet fijo por cada 100 habitantes | 2024-2026 | [23][24][25] |
+| 9 | Aislamiento | Vía a Plato inconclusa; unos 180 km de vías terciarias por mejorar; 400 accesos de internet fijo en 2026-T2, unos 2,8 por cada 100 habitantes con la serie DANE vigente (cálculo propio; MinTIC publica 2,63 con la serie anterior) | 2024-2026 | [23][24][25][15] |
 | 10 | Capacidad fiscal y transparencia | 91,89 % de los ingresos fueron transferencias; 0,0 puntos en gobierno abierto; 75,7 % del valor contratado, por contratación directa (cálculo propio) | 2024 | [22][26] |
 
 > **Análisis.** Casi todas las líneas base son de 2018 o 2021 y deben actualizarse antes de fijar metas. La pobreza no es un eje aparte: la reducen todos.
@@ -76,7 +76,7 @@ En 2027 Tenerife tendrá 14.547 habitantes, el 51,8 % fuera de la cabecera, y se
 
 ### Eje 2. Vivir con el río: riesgo, tierra, ordenamiento y vivienda
 
-**Problema.** El 43,44 % de los predios rurales espacializables (14.239 ha) es susceptible de inundación [9]. En San Luis la inundación de noviembre de 2022 afectó a unas 501 familias, y la comunidad dice que más de 600 siguen en riesgo [31][9]. El EOT no tiene cartografía de amenazas, aunque sigue vigente mientras no se adopte otro [9][32], y 718 de los 1.197 predios informales son presuntamente públicos [9]. De las 308 viviendas del Fondo Adaptación, a julio de 2021 había 64 entregadas, 89 terminadas pero no habitables y 151 en ejecución, con el contrato suspendido [33].
+**Problema.** El 43,44 % de los predios rurales espacializables (14.239 ha) es susceptible de inundación [9]. En San Luis la inundación de noviembre de 2022 afectó a unas 501 familias, y la comunidad dice que más de 600 siguen en riesgo [31][9]. El EOT no tiene cartografía de amenazas, aunque sigue vigente mientras no se adopte otro [9][32], y 718 de los 1.197 predios informales son presuntamente públicos [9]. Del proyecto de 308 viviendas del Fondo Adaptación había 304 contratadas; a julio de 2021, 64 estaban entregadas, 89 terminadas pero no habitables y 151 en ejecución, con el contrato suspendido [33].
 
 **Objetivo.** Menos familias expuestas, un territorio ordenado y más hogares con vivienda segura y tierra formalizada.
 
@@ -247,7 +247,7 @@ El Plan de Desarrollo vigente se construyó con 8 encuentros y unas 390 personas
 
 1. ¿Cuáles son sus tres a cinco prioridades? Los insumos no registran propuestas programáticas suyas.
 2. ¿Continuidad o distancia frente al Plan de Desarrollo 2024-2027?
-3. ¿Con qué partido o coalición se inscribirá, y quién valida el programa?
+3. ¿En qué fecha surtió efecto su renuncia al Concejo? Si fue a más tardar el 29 de junio de 2026, puede buscar el aval de otro partido. Si fue después, la ruta segura es el aval de la U, y la coalición con la U o las firmas requieren concepto formal (ver [alternativas de partido](../electoral/alternativas-de-partido.md)). Con eso: ¿con qué partido o coalición se inscribirá y quién valida el programa?
 4. ¿Qué postura tendrá sobre EDESMA, y cómo votó su creación y el impuesto de alumbrado?
 5. San Luis: ¿reubicación, obras o ambas?
 6. ¿Propondrá actualizar el catastro, aunque se lea como alza del predial?

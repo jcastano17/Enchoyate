@@ -9,7 +9,7 @@ Elaborado solo con fuentes públicas (resultados de la Registraduría publicados
 1. **Alcaldía abierta y de margen corto.** Las cuatro elecciones de alcalde desde 2015 se definieron por 219 a 393 votos, con participación cercana al 80 % [1][2][3][4]. En 2023 ganó Jorge Miguel Mercado Botero (U) con 4.714 votos frente a 4.458 de Alexander Roncallo (Liberal) [4]. Mercado no puede reelegirse; la elección es el 31-oct-2027 [5][6].
 2. **Un segundo constante.** Un Roncallo Miranda quedó segundo las cuatro veces, con 46 % a 48 % y por tres partidos: Helton John (Cambio Radical, 2015; Conservador, 2021) y Alexander Alberto (Liberal, 2019 y 2023) [1][2][3][4]. Alexander aceptó la curul de oposición en el Concejo tras la elección de 2023 y renunció a ella desde el 1-may-2024 [7].
 3. **Concejo fragmentado; la U pierde peso.** El Liberal fue la lista más votada en 2019 y 2023. En 2023 entraron La Fuerza de la Paz (20,29 %) y Fuerza Ciudadana (17,04 %), y la U cayó del 31,04 % al 16,37 % [8][9]. El Concejo 2024-2027 quedó con Liberal 3 más la curul de oposición, La Fuerza de la Paz 2, Fuerza Ciudadana 2, U 2 y AICO 1 [10][11].
-4. **El candidato.** Según dos columnas de El Informador, «Encho» es Edinson Ledesma Marenco, concejal de la U [12][13]. Fue elegido concejal en 2019 (386 votos) y en 2023 (400) [8][14][11][10]: el 8,5 % de lo que sacó el alcalde electo en 2023 (cálculo propio).
+4. **El candidato.** «Encho» es Edinson de Jesús Ledesma Marenco: el equipo de campaña confirmó su identidad el 3-dic-2026, y la grafía oficial es «Edinson». Fue elegido concejal por la U en 2019 (386 votos) y en 2023 (400) [8][14][11][10]: el 8,5 % de lo que sacó el alcalde electo en 2023 (cálculo propio). Según el equipo (3-dic-2026), hoy ya no es concejal. Las fechas de su renuncia y de la aceptación están pendientes, y de ellas depende si puede aspirar por otro partido: la renuncia debía surtir efectos a más tardar el 29-jun-2026 (ver el documento legal).
 5. **Riesgo alto y más inscritos que adultos.** La MOE puso a Tenerife en riesgo alto por factores de fraude en 2023, con antecedentes de trashumancia en nivel extremo [15], y lo volvió a señalar en 2026 [16]. El censo creció 25,7 % desde 2015, hasta 12.231 personas, y supera en 29,5 % a la población de 18 años o más que proyecta el DANE (cálculos propios) [1][17][18].
 
 ## Reglas y fechas para 2027
@@ -56,7 +56,7 @@ Cálculos propios con la población proyectada por el DANE [22][18], el censo de
 | Año | Ganador (partido) | Votos | Segundo (partido) | Votos | Margen | Participación | Fuente |
 |---|---|---:|---|---:|---:|---:|---|
 | 2011 | Ómar Alejandro Vanegas Lora (U) | s. d. | s. d. | s. d. | s. d. | s. d. | [29][30] |
-| 2014, atípica (22-jun) | s. d.; cinco inscritos | s. d. | s. d. | s. d. | s. d. | s. d. | [30] |
+| 2014, atípica (22-jun) | Pierino Loren Moscote Hernández (Liberal), por confirmar: Opinión Caribe lo llamaba alcalde en ago-2015; cinco inscritos | s. d. | s. d. | s. d. | s. d. | s. d. | [30][52] |
 | 2015 | Jorge Miguel Mercado Botero (Liberal) | 3.844 (51,34 %) | Helton John Roncallo Miranda (Cambio Radical) | 3.451 (46,09 %) | 393 (5,25 pts) | 78,15 % | [1] |
 | 2019 | Freddy Rafael Ramos Hernández (U) | 4.395 (51,30 %) | Alexander Alberto Roncallo Miranda (Liberal) | 4.114 (48,02 %) | 281 (3,28 pts) | 80,58 % | [2] |
 | 2021, atípica (9-may) | Andrés Adolfo del Portillo Simanca (Liberal) | 4.358 (50,80 %)* | Helton John Roncallo Miranda (Conservador) | 4.139 (48,25 %)* | 219 (2,56 pts) | 79,71 % | [3][31] |
@@ -66,7 +66,7 @@ Porcentajes sobre votos válidos. *En 2021, sobre los 8.578 votantes, como los p
 
 ### Vacancias y elecciones atípicas
 
-- **2013-2014.** El Espectador informó el 17-jun-2013 de la captura del alcalde Vanegas Lora en Santa Marta, con fines de extradición: lo requería una corte federal del Distrito Sur de Florida por delitos de narcóticos (acusación del 25-ene-2013) [32]. El Informador publicó que renunciaría [29]. No se conoce el desenlace judicial. Para la atípica del 22-jun-2014 se inscribieron cinco candidatos [30]; no se halló el ganador.
+- **2013-2014.** El Espectador informó el 17-jun-2013 de la captura del alcalde Vanegas Lora en Santa Marta, con fines de extradición: lo requería una corte federal del Distrito Sur de Florida por delitos de narcóticos (acusación del 25-ene-2013) [32]. El Informador publicó que renunciaría [29]. No se conoce el desenlace judicial. Para la atípica del 22-jun-2014 se inscribieron cinco candidatos [30]; no se halló el resultado, pero Opinión Caribe presentaba en agosto de 2015 como alcalde de Tenerife a uno de ellos, Pierino Loren Moscote Hernández, inscrito por el Liberal [30][52].
 - **2020-2021.** El alcalde Freddy Ramos murió el 29-dic-2020 [26][3]. Hubo al menos dos alcaldes encargados: Yang Paul Domínguez, según una sentencia del 14-ene-2021 [33], y Richard Barros Perea, designado por el decreto departamental 0021 de 2021, según El Heraldo, y que figura en una sentencia del 9-abr-2021 [26][34]. La atípica, fijada para el 28-mar-2021, se aplazó al 9-may-2021 [26].
 
 ### Nombres que se repiten
@@ -88,7 +88,7 @@ Mercado Botero ganó por el Liberal en 2015 y por la U en 2023 [1][4]. El nombre
 | Independientes | — | — | 96 (1,08 %) · 0 |
 | Votantes (participación) | 7.355 (75,59 %) | 8.599 (79,67 %) | 9.235 (78,64 %) |
 
-Votos: [36][8][9][11]; curules: [14][10]. «Oposición»: curul de Alexander Roncallo como segundo en la alcaldía. En 2011, según El Informador, salieron 5 liberales, 4 de la U, 1 conservador y 1 sin partido indicado [35].
+Votos: [36][8][9][11]; curules: [14][10]. Porcentajes tal como los publica el preconteo de la Registraduría (truncados a dos decimales, no redondeados), igual que los de Ledesma más abajo; los cálculos propios se redondean. «Oposición»: curul de Alexander Roncallo como segundo en la alcaldía. En 2011, según El Informador, salieron 5 liberales, 4 de la U, 1 conservador y 1 sin partido indicado [35].
 
 | Lista | Concejo 2020-2023 (acta de instalación) | Concejo 2024-2027 (Plan de Desarrollo) |
 |---|---|---|
@@ -128,7 +128,7 @@ Fuentes: [8][11]. No figura en las listas de 2015 ni entre los electos de 2011 [
 | 2019 | Carlos Eduardo Caicedo Omar (Fuerza Ciudadana): 3.882 (50,65 %) | Luis Miguel Cotes Habeych (Coalición Magdalena Gana): 3.403 (44,40 %) | 8.633 (79,98 %) | [38] |
 | 2023 | Rafael Alejandro Martínez (Fuerza Ciudadana): 4.769 (54,87 %) | Mallath Paola Martínez Cantillo (Magdalena Tiene Futuro): 3.460 (39,81 %) | 9.604 (81,78 %) | [39] |
 
-El Consejo de Estado anuló el 8-may-2025 la elección de Martínez por doble militancia: el 21-sep-2023 respaldó en público a dos candidatas del Partido de la U [40]; la decisión se ratificó en julio [41]. En la atípica del 23-nov-2025 ganó María Margarita Guerra (Fuerza Ciudadana), con el 56,06 % frente a Rafael Noya, y votó el 31,23 % del departamento [42][41].
+El Consejo de Estado anuló el 8-may-2025 la elección de Martínez por doble militancia: el 21-sep-2023 respaldó en público a dos candidatas del Partido de la U [40]. El fallo quedó en firme el 30-jul-2025 [53]. En la atípica del 23-nov-2025 ganó María Margarita Guerra Zúñiga, candidata de la coalición de Fuerza Ciudadana con el Partido Ecologista y Comunes, con 188.380 votos (56,05 % del preconteo, según Blu Radio [54]; El Tiempo publicó 56,06 % [41]) frente a Rafael Noya, y votó el 31,23 % del departamento [42][41]. El Consejo de Estado confirmó su elección el 2-oct-2026 [55].
 
 | Asamblea, votos en Tenerife | 2019 | 2023 (37 de 39 mesas) |
 |---|---:|---:|
@@ -183,7 +183,7 @@ Esta sección interpreta los datos anteriores; no añade hechos.
 
 - **Lo local moviliza el doble.** En las locales vota cerca del 80 % del censo; en las primeras vueltas presidenciales, entre el 36 % y el 48 % (9.617 votantes para alcalde en 2023; 5.027 en la primera vuelta de 2026). La alcaldía se gana con estructura local, no con la ola nacional.
 - **Meta orientativa: unos 5.000 votos.** Los ganadores sacaron entre el 39,5 % y el 40,7 % del censo de su año. Con los 12.231 habilitados de mayo de 2026, eso son 4.830 a 4.980 votos, y el censo crecerá hasta el cierre de cédulas.
-- **Se gana sumando listas.** Mercado sacó en 2023 3,3 veces los votos de la lista de la U al Concejo, y Roncallo 1,7 veces los de la liberal (2019: Ramos 1,7 y Roncallo 1,4; 2015: Mercado 2,0 y Helton Roncallo 1,3; Concejo de 2015 y 2023 con boletines parciales). La alcaldía alterna entre la U y el Liberal desde 2011 (falta el ganador de 2014) y los nombres cambian de partido: pesan más las alianzas que las etiquetas.
+- **Se gana sumando listas.** Mercado sacó en 2023 3,3 veces los votos de la lista de la U al Concejo, y Roncallo 1,7 veces los de la liberal (2019: Ramos 1,7 y Roncallo 1,4; 2015: Mercado 2,0 y Helton Roncallo 1,3; Concejo de 2015 y 2023 con boletines parciales). La alcaldía alterna entre la U y el Liberal desde 2011 (falta confirmar el ganador de 2014) y los nombres cambian de partido: pesan más las alianzas que las etiquetas.
 - **El techo de los Roncallo.** Su votación crece con el censo (de 3.451 a 4.458), pero se queda entre el 35,5 % y el 38,5 % del censo, siempre a menos de 400 votos del ganador: si vuelven a competir, partirán de unos 4.500.
 - **Fuerzas bisagra.** La Fuerza de la Paz, Fuerza Ciudadana y AICO sumaron el 52 % del voto al Concejo en 2023 y ninguna llevó candidato a la alcaldía. Su alineamiento puede decidir 2027.
 - **El candidato.** Ledesma tiene una base estable (386 y 400 votos), que en 2023 fue el 27,7 % de su lista. Para la meta necesita unas doce veces esa votación: la ruta pasa por el bloque del alcalde, por las fuerzas bisagra o por ambas.
@@ -209,7 +209,7 @@ Esta sección interpreta los datos anteriores; no añade hechos.
 ## Por verificar
 
 - **Escrutinios.** Todo es preconteo; colombia.com y La República reproducen el mismo feed y no se corroboran entre sí. Faltan los E-14, E-24, E-26 y las declaratorias de 2015 a 2023; hay boletines parciales (Concejo 2015 y 2023, Asamblea 2023). La atípica de 2021 solo tiene prensa, y las cifras de blanco, nulos y no marcados de Radio Nacional no cuadran (se usaron las de El Nuevo Siglo) [3][31].
-- **2011 y 2014.** Faltan los votos de 2011 y el ganador de la atípica de 2014; una pista previa sin fuente apunta a Pierino Loren Moscote, inscrito por el Liberal [30].
+- **2011 y 2014.** Faltan los votos de 2011 y el resultado de la atípica de 2014. Opinión Caribe (26-ago-2015) llamaba «alcalde de Tenerife» a Pierino Loren Moscote Hernández, uno de los cinco inscritos de 2014, por el Liberal [30][52]. Eso indica que ganó esa atípica, pero falta confirmarlo con el resultado.
 - **Vanegas.** El Espectador sitúa la captura en junio de 2013 en Santa Marta [32]; El Nuevo Siglo dice que renunció «el 2 de febrero» tras ser detenido «en diciembre» en Florida [30]. La fecha de la renuncia es incierta.
 - **Nombres.** El ganador de 2021 aparece también como «Andres Rodolfo» (El Nuevo Siglo) y «del Portillo Cervantes» (El Heraldo) [31][26]; se usa la forma de Radio Nacional y del preconteo de 2015 [3][36]. Otros nombres tienen variantes menores (Fredy o Freddy Ramos, «Edindon» Ledesma).
 - **Vacante de Roncallo.** No se sabe quién ocupa la curul desde el 1-may-2024.
@@ -217,14 +217,15 @@ Esta sección interpreta los datos anteriores; no añade hechos.
 - **Investigación del CNE (no verificable).** Fragmentos de buscador atribuyen al CNE una investigación de oficio (Resolución 4236) por presunta inscripción irregular de cédulas en Tenerife entre el 13-mar-2021 y el 13-ene-2022, y una Resolución 10343 que decretó pruebas [51]. El documento no se pudo abrir, así que nada de esto está confirmado; el periodo coincidiría con el salto del censo de 2021-2022.
 - **Asonada de 2019.** La MOE registra que el 21-oct-2019 «seguidores de la candidata Conservadora Adelaida Hernández» quisieron «linchar al registrador por rumores de fraude» y que este fue escoltado hasta Plato [15]. Pero el preconteo de 2019 no muestra candidatos conservadores a alcaldía o Concejo ni a nadie con ese nombre [2][8]: pudo ser una candidatura retirada o revocada, o un error de la fuente.
 - **MOE 2026.** El nivel de Tenerife se dedujo del color del mapa.
-- **«Encho» y la presidencia de 2025.** Solo constan en dos columnas de El Informador [12][13].
+- **Presidencia de 2025.** Solo consta en una columna de El Informador (19-sep-2025) [13]; falta el acta de la mesa directiva. La identidad de «Encho» la confirmó el equipo el 3-dic-2026.
+- **Renuncia a la curul.** Según el equipo (3-dic-2026), ya no es concejal; faltan la fecha de la renuncia, el acto de aceptación y la fecha de efectos.
 - **Otros vacíos.** Electos al Concejo en 2015; resultados de Tenerife en la atípica de gobernador de 2025; número oficial de concejales para 2028-2031 (con la proyección del DANE serían 11); consultas internas de 2025 y elecciones de JAL, no revisadas.
 - **Pistas previas corregidas.** Ledesma fue candidato de la U, no del Liberal; Sining, de Independientes, no de ASI, y Ramos murió el 29-dic-2020, no en enero de 2021 [11][4][26].
 
 ## Preguntas para el equipo de campaña
 
-1. ¿Confirma el candidato el apodo «Encho»? ¿Cómo figurará en el tarjetón?
-2. ¿Sigue Ledesma en la U y tendrá su aval? Si no, hay que revisar los plazos de doble militancia (documento legal).
+1. ¿Cómo figurará en el tarjetón: usará el apodo «Encho»?
+2. ¿Desde qué fecha surtió efectos su renuncia al Concejo, y cuándo y con qué acto se aceptó? Si surtió efectos a más tardar el 29-jun-2026, puede buscar otro aval; si fue después, la vía segura es el aval de la U (ver `electoral/alternativas-de-partido.md` y el documento legal).
 3. ¿Quién será el candidato del bloque del alcalde Mercado? Una columna de 2025 alude a un «futuro candidato a la Alcaldía» sin nombrarlo [13].
 4. ¿Volverán a competir Alexander o Helton Roncallo? ¿Por qué renunció Alexander a la curul y quién lo reemplazó?
 5. ¿Qué harán La Fuerza de la Paz (con Jorge Anaya Moscote, el concejal más votado de 2023), Fuerza Ciudadana y AICO? ¿Cabe una alianza entre la U y el Liberal?
@@ -288,3 +289,7 @@ Esta sección interpreta los datos anteriores; no añade hechos.
 49. colombia.com, con datos de la Registraduría. «Cámara de Representantes 2026 – Magdalena», votación en Tenerife, 40 de 40 mesas (8-mar-2026). <https://www.colombia.com/elecciones/2026/resultados/camara.aspx?C=CA&D=21&M=85>
 50. Misión de Observación Electoral (MOE). «Mapas de Riesgo Electoral 2019», Mapas 4 y 38 (2019). <https://moe.org.co/wp-content/uploads/2019/11/Mapas-de-Riesgo-Electoral-2019-_DIGITAL.pdf>
 51. Registraduría Nacional del Estado Civil (archivo). «Resolución 4236» del CNE sobre inscripción de cédulas en Tenerife (archivo con fecha 5-jul-2023 en su nombre). No se pudo abrir: el sitio devolvió un desafío anti-bots y un error 403. <https://www.registraduria.gov.co/IMG/pdf/20230705_resolucion-4236_tenerife.pdf>
+52. Opinión Caribe. «Capturado alcalde de Tenerife Pierino Loren Moscote Hernández» (26-ago-2015). <https://www.opinioncaribe.com/2015/08/26/capturado-alcalde-de-tenerife-pierino-loren-moscote-hernandez/>
+53. El Tiempo. «Quedó en firme fallo del Consejo de Estado: Magdalena quedó sin gobernador tras la salida de Rafael Martínez» (31-jul-2025). <https://www.eltiempo.com/colombia/otras-ciudades/quedo-en-firme-fallo-del-consejo-de-estado-magdalena-quedo-sin-gobernador-tras-la-salida-de-rafael-martinez-3477302>
+54. Blu Radio. «Electa María Margarita Guerra como gobernadora del Magdalena» (23-nov-2025). <https://www.bluradio.com/politica/electa-maria-margarita-guerra-como-gobernadora-del-magdalena-rg10>
+55. Blu Radio. «Consejo de Estado mantiene elección de Margarita Guerra como gobernadora del Magdalena» (2-oct-2026). <https://www.bluradio.com/regiones/caribe/consejo-de-estado-mantiene-eleccion-de-margarita-guerra-como-gobernadora-del-magdalena-rg10>

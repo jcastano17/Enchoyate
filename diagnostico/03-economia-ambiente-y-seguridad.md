@@ -8,7 +8,7 @@ Documento elaborado con fuentes públicas (DANE, DNP-TerriData, ANT, UPRA, UNGRD
 
 1. **Economía pequeña, de servicios y ganadería.** El valor agregado (VA) fue de $154,8 mil millones en 2024 (provisional; 0,67 % del Magdalena): 72,9 % terciario, 21,0 % primario y 6,0 % secundario. Por habitante equivale al 41,2 % del promedio nacional [1][2]. Los pastos ocupan el 80 % del área agropecuaria [4], pero el agro recibió el 1 % de la inversión municipal en 2025 [2].
 2. **Tierra sin títulos, catastro ni ordenamiento al día.** La ANT estima que 1.197 de 2.957 predios rurales (42 % del área municipal) tienen alguna informalidad. El catastro está desactualizado desde 2015 y el EOT venció en 2016 sin cartografía de amenazas. Hay conflictos latentes por playones e islas del río [4].
-3. **Inundación y sequía.** En San Luis hubo 547 familias afectadas en 2011 y unas 501 en 2022 [7][12], y según la comunidad más de 600 siguen en riesgo [4]. Por El Niño hubo calamidad pública en 2015-2016 y en 2024 [9][13].
+3. **Inundación y sequía.** En San Luis hubo 547 familias afectadas en 2011 y unas 501 en 2022 [7][12], y según la comunidad más de 600 siguen en riesgo [4]. Por El Niño hubo calamidad pública en 2015-2016 y en 2024 [9][13], y el Decreto 076 del 26-ago-2026 la declaró de nuevo por vendavales y lluvias, un brote de dengue y la preparación ante El Niño [26].
 4. **Legado paramilitar.** Según el CNMH, el Bloque Norte de las AUC controló Tenerife desde 1999 [15]; la comunidad recuerda un desplazamiento intenso hasta 2002 [4]. Los hechos victimizantes repuntaron a 89 en 2023 [3]. No es municipio PDET [16].
 5. **Violencia baja en números pero volátil, y riesgo electoral alto.** Hubo entre 0 y 5 homicidios al año desde 2014 [3][4], y la comunidad reporta extorsión y presencia transitoria del Clan del Golfo [4]. La MOE ubicó a Tenerife en riesgo alto de fraude en 2023, por antecedentes de trashumancia, y en riesgo alto por fraude y violencia en su mapa de 2026 [19][20].
 
@@ -26,9 +26,9 @@ El VA creció 117,5 % nominal entre 2018 y 2024 [1][2], pero solo 2,8 % en 2024 
 
 **Empleo.** El dato municipal más reciente de empleo formal es de 2016: 3,65 % de la población (243 cotizantes en promedio mensual), según FILCO de MinTrabajo [3].
 
-**Inversión.** En 2025 la inversión agropecuaria fue de $295,5 millones: el 1,0 % del total y $20.457 por habitante, frente a $61.187 en promedio en la tipología del municipio (dato que el municipio reporta al CUIPO) [2]. Para 2026 el Plan de Acción estima un SGP de $30.160 millones e ingresos corrientes de libre destinación (ICLD) de $1.500 millones. Asigna el 65 % de la inversión a Visión de Bienestar, el 15 % a Desarrollo y Ordenamiento, el 10 % a Visión de Progreso, el 6 % a Soberanía Alimentaria (UMATA y pescadores) y el 4 % a Gobierno para Todos [6].
+**Inversión.** En 2025 la inversión agropecuaria fue de $295,5 millones: el 1,0 % del total y $20.457 por habitante, frente a $61.187 en promedio en la tipología del municipio (dato que el municipio reporta al CUIPO) [2]. Para 2026 el Plan de Acción estima un SGP de $30.160 millones e ingresos corrientes de libre destinación (ICLD) propios de $1.500 millones (según el decreto de categorización para 2027, los ICLD de 2025 certificados por la CGR fueron $5.021,6 millones y el funcionamiento consumió el 77,81 % de ellos [25]; ver el diagnóstico de finanzas). Asigna el 65 % de la inversión a Visión de Bienestar, el 15 % a Desarrollo y Ordenamiento, el 10 % a Visión de Progreso, el 6 % a Soberanía Alimentaria (UMATA y pescadores) y el 4 % a Gobierno para Todos [6].
 
-> **Análisis.** Es una economía pequeña que depende de las transferencias: los ICLD equivalen al 5 % del SGP previsto (cálculo propio). Con un crecimiento nominal de 2,8 % en 2024, el VA real probablemente se estancó o cayó. El sector primario aporta la quinta parte del VA y ocupa casi todo el suelo, pero recibe una fracción mínima de la inversión.
+> **Análisis.** Es una economía pequeña que depende de las transferencias: los ICLD propios estimados equivalen al 5 % del SGP previsto (cálculo propio). Con un crecimiento nominal de 2,8 % en 2024, el VA real probablemente se estancó o cayó. El sector primario aporta la quinta parte del VA y ocupa casi todo el suelo, pero recibe una fracción mínima de la inversión.
 
 ## Producción agropecuaria
 
@@ -95,7 +95,7 @@ El Plan de Acción 2026 incluye insumos para 5 asociaciones de pescadores, jaula
 
 **Hidrocarburos y minería.** Según la tabla de condicionantes del POSPR, 36.631,04 ha (1.138 predios, el 78,59 % de los espacializables) están en el mapa de tierras de hidrocarburos, 28.999,51 ha (926 predios) en el área de un proyecto licenciado por la ANLA y 156,48 ha en un título minero; el texto del documento da 36.580,36 y 28.820,94 ha [4]. Son cerca de tres cuartas partes del municipio y casi el 60 %, respectivamente (cálculo propio). No se identificaron el bloque, el operador ni el expediente de la ANLA.
 
-> **Análisis.** Sin catastro al día, sin EOT vigente y sin cartografía de amenazas, el municipio no puede delimitar con rigor dónde no construir, cobra el predial sobre una base catastral que no se actualiza desde 2015 y entra con dificultad a programas de tierras. Conviven fraccionamiento y concentración: más de la mitad del área está en predios menores que la UAF, y en 2014 el 5 % de las UPA tenía el 41,5 % del área censada. El barrido predial cuesta 1,8 veces los ICLD previstos para 2026 (cálculo propio): depende de financiación nacional.
+> **Análisis.** Sin catastro al día, sin EOT vigente y sin cartografía de amenazas, el municipio no puede delimitar con rigor dónde no construir, cobra el predial sobre una base catastral que no se actualiza desde 2015 y entra con dificultad a programas de tierras. Conviven fraccionamiento y concentración: más de la mitad del área está en predios menores que la UAF, y en 2014 el 5 % de las UPA tenía el 41,5 % del área censada. El barrido predial cuesta 1,8 veces los ICLD propios previstos para 2026 (cálculo propio): depende de financiación nacional.
 
 ## Ambiente y gestión del riesgo
 
@@ -114,6 +114,7 @@ El Plan de Acción 2026 incluye insumos para 5 asociaciones de pescadores, jaula
 | 17-sep-2022 | Inundación en Real del Obispo y El Juncal | 100 viviendas, 160 personas y 3 vías terciarias | 400 kits de alimentos ($50 millones) | [12] |
 | 27-nov-2022 | Inundación en San Luis | Unas 501 familias (cerca de 2.500 personas); alcantarillado saturado, motobombas insuficientes y enfermedades respiratorias | — | [12] |
 | 2024 | Sequía por El Niño: racionamiento desde el 1-feb y 1 acueducto afectado | Calamidad Pública No. 051 del 22-ene-2024 | — | [13] |
+| 26-ago-2026 | Calamidad pública municipal (Decreto 076) por vendavales y lluvias, un brote de dengue y la preparación ante El Niño | Viviendas destechadas y vías terciarias colapsadas en la cabecera y los seis corregimientos, según el decreto | — | [26] |
 
 —: no reportado en la verificación. Hay registros menores en 2011, 2012, 2013, 2014, 2015 y 2021 (inundaciones, vendavales de hasta 50 viviendas o familias y un desbordamiento de arroyo en Santa Inés) [7][8][10].
 
@@ -206,7 +207,7 @@ Casos: DIJIN, citados en el POSPR [4]. Tasas de homicidio intencional: TerriData
 5. **Hidrocarburos.** Tres cuartas partes del área están en el mapa de hidrocarburos y no se sabe qué proyecto hay detrás. Fijar posición sin esa información es arriesgado.
 6. **Memoria del conflicto.** Toda referencia al pasado paramilitar o al Pacto de Chibolo debe atribuirse al CNMH y no apuntar a personas concretas.
 7. **Números pequeños.** Un solo caso duplica una tasa: hablar de casos evita el alarmismo y la minimización.
-8. **Margen fiscal.** Con ICLD de $1.500 millones, jarillones, vías, muelle, acueducto o barrido predial dependen de cofinanciación nacional o departamental; el programa debe decir con qué fuentes cuenta.
+8. **Margen fiscal.** Con ICLD propios estimados en $1.500 millones y un funcionamiento que en 2025 consumió el 77,81 % de los ICLD, jarillones, vías, muelle, acueducto o barrido predial dependen de cofinanciación nacional o departamental; el programa debe decir con qué fuentes cuenta.
 
 ## Por verificar
 
@@ -231,7 +232,7 @@ Casos: DIJIN, citados en el POSPR [4]. Tasas de homicidio intencional: TerriData
 - **Alertas tempranas.** No se encontró ninguna específica para Tenerife en 2024-2026, ni se abrió el texto oficial de la AT 020-2025 [18].
 - **Pistas para otras dimensiones.** TerriData da 0,00 puntos a Tenerife en «Gobierno abierto y transparencia 2024», quizá por falta de reporte, y el Plan de Acción 2026 se propone llevar el acueducto a 18 horas diarias.
 
-**Vacíos de información:** total histórico del RUV y desglose por hecho victimizante; delitos de 2026; actos de calamidad; Plan de Desarrollo 2024-2027 y PMGRD (el sitio de la Alcaldía no muestra los enlaces); estado de los jarillones; acciones de CORPAMAG en las ciénagas Doña Francisca, El Morro y Zura y en Los Patos; censo bovino del ICA; censo de pescadores; transporte fluvial; empleo formal posterior a 2016; desglose de la MOE 2026 y mapa para 2027, y proyecto y operador del área licenciada por la ANLA.
+**Vacíos de información:** total histórico del RUV y desglose por hecho victimizante; delitos de 2026; decretos de calamidad de 2022 y 2024; PMGRD (no se halló en el sitio de la Alcaldía); estado de los jarillones; acciones de CORPAMAG en las ciénagas Doña Francisca, El Morro y Zura y en Los Patos; censo bovino del ICA; censo de pescadores; transporte fluvial; empleo formal posterior a 2016; desglose de la MOE 2026 y mapa para 2027, y proyecto y operador del área licenciada por la ANLA.
 
 ## Preguntas para el equipo de campaña
 
@@ -240,16 +241,16 @@ Casos: DIJIN, citados en el POSPR [4]. Tasas de homicidio intencional: TerriData
 3. ¿Cómo se relacionará con las 35 asociaciones agroproductivas, la ANUC, las 5 asociaciones de pescadores, el Consejo Comunitario de Tucurinca y las asociaciones de mujeres?
 4. ¿Qué postura tendrá frente a los hidrocarburos y el área licenciada por la ANLA? ¿Puede averiguar qué proyecto y qué operador son?
 5. Para San Luis, ¿reubicación de las más de 600 familias en riesgo, jarillones y drenajes, o ambas cosas?
-6. ¿Cómo se reducirá la vulnerabilidad del acueducto ante El Niño (calamidades de 2015-2016 y 2024)?
+6. ¿Cómo se reducirá la vulnerabilidad del acueducto ante El Niño (calamidades de 2015-2016, 2024 y 2026)?
 7. ¿Qué protocolos de seguridad tendrá el equipo frente a la extorsión y el Clan del Golfo en El Juncal, San Antonio y la zona rural?
 8. ¿Qué se coordinará con la Registraduría, la MOE y la Policía contra la trashumancia y las asonadas mientras siga abierta la inscripción de cédulas (hasta el 31-ago-2027)?
-9. ¿«Encho» es Edinson de Jesús Ledesma Marenco? Es una hipótesis sin confirmar; hay que confirmarla antes de atribuirle cargos o antecedentes.
+9. Identidad resuelta: según el equipo de campaña (3-dic-2026), «Encho» es Edinson de Jesús Ledesma Marenco (grafía oficial «Edinson»); su trayectoria pública está en `candidato/perfil-publico.md`.
 10. ¿Tenerife es ZOMAC? Hay que confirmarlo con el Decreto 1650 de 2017 antes de prometer incentivos tributarios.
 11. ¿Qué explica los picos de 2023 (89 hechos victimizantes y 5 homicidios)? Hace falta el desglose del RUV y del SIEDCO.
 12. ¿Cómo se priorizará la inversión entre jarillones, vías terciarias, muelle, acueducto y agro, que hoy recibe el 1 %?
 13. ¿En qué quedaron las obras del boquete de 2010 y del caño del Real del Obispo que mencionó el exalcalde?
 14. ¿Está Tenerife entre los 31 municipios del plan de salvaguardia de la pesca artesanal del Magdalena?
-15. ¿Puede el equipo conseguir el Plan de Desarrollo 2024-2027, el PMGRD y los decretos de calamidad?
+15. ¿Puede el equipo conseguir el PMGRD, los decretos de calamidad de 2022 y 2024 y la relación de contratos firmados con el régimen de calamidad del Decreto 076 de 2026?
 16. ¿Qué plan logístico habrá si hay crecientes en la recta final o el día de la elección?
 
 ## Fuentes
@@ -278,3 +279,5 @@ Casos: DIJIN, citados en el POSPR [4]. Tasas de homicidio intencional: TerriData
 22. Registraduría Nacional del Estado Civil. Resolución 12338 de 2026, calendario de las elecciones de autoridades territoriales del 31-oct-2027 (28-oct-2026), citada en el documento de marco legal del repositorio; copia escaneada alojada por Extrategia Medios. <https://extrategiamedios.com/wp-content/uploads/2026/10/PDF.-Resolucion-Registraduria-definio-el-calendario-electoral-de-2027.pdf>
 23. Congreso de la República. Código Penal (Ley 599 de 2000), título XIV, art. 389 (Secretaría General del Senado). <http://www.secretariasenado.gov.co/senado/basedoc/ley_0599_2000_pr015.html>
 24. SieteDías. «La pesca artesanal del río Magdalena es declarada Patrimonio Cultural Inmaterial de la Humanidad» (3-dic-2026). <https://sietedias.co/la-pesca-artesanal-del-rio-magdalena-es-declarada-patrimonio-cultural-inmaterial-de-la-humanidad/>
+25. Alcaldía de Tenerife. Decreto 090 del 15-oct-2026, categorización del municipio para la vigencia 2027, con los ICLD de 2025 certificados por la CGR (publicado el 3-nov-2026). <http://www.tenerife-magdalena.gov.co/sites/tenerifemagdalena/content/files/000348/17356_dec-categorizacion-2027-tenerife--pagina.pdf>
+26. Alcaldía de Tenerife. Decreto 076 del 26-ago-2026, declaratoria de calamidad pública (publicado el 7-sep-2026). <https://tenerifemagdalena.micolombiadigital.gov.co/sites/tenerifemagdalena/content/files/000347/17314_decreto-solicitud-de-calamidad-publicaescaneado.pdf>

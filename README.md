@@ -2,7 +2,7 @@
 
 Repositorio de trabajo de la aspiración de Edinson de Jesús «Encho» Ledesma Marenco a la Alcaldía de Tenerife (Magdalena), en las elecciones del 31 de octubre de 2027.
 
-Todo lo que hay aquí es investigación con fuentes públicas, verificada por cruce de fuentes, con fecha de corte del 3 de diciembre de 2026. Es material interno de análisis para el equipo, no propaganda electoral.
+La investigación usa fuentes públicas, verificadas por cruce de fuentes, con fecha de corte del 3 de diciembre de 2026. Dos datos vienen del equipo de campaña (3 de diciembre de 2026): la confirmación de la identidad del candidato y que hoy no es concejal; están por confirmar la fecha de su renuncia y la de su aceptación. Las secciones «Análisis» y el programa son interpretación o propuestas para discutir. Es material interno de análisis para el equipo, no propaganda electoral.
 
 ## Por dónde empezar
 
@@ -22,7 +22,7 @@ Todo lo que hay aquí es investigación con fuentes públicas, verificada por cr
 | | [mapa-politico-magdalena.md](electoral/mapa-politico-magdalena.md) | Las 30 alcaldías, la Gobernación, la Asamblea y el Congreso en el Magdalena |
 | | [alternativas-de-partido.md](electoral/alternativas-de-partido.md) | Rutas de aval: la U, otro partido, coalición o firmas, con su viabilidad legal y política |
 | `datos/` | [alcaldes-magdalena-2024-2027.csv](datos/alcaldes-magdalena-2024-2027.csv) | Base de las 30 alcaldías: alcalde, aval, votación, segundo lugar, novedades, fuente y estado de verificación |
-| `mapa-interactivo/` | [README.md](mapa-interactivo/README.md) | Página con el mapa de las 30 alcaldías por forma de aval y por partido, ficha por municipio y lectura para Tenerife; se arma desde el CSV con `build.py` |
+| `mapa-interactivo/` | [README.md](mapa-interactivo/README.md) | Página con el mapa de las 30 alcaldías por forma de aval y por partido, ficha por municipio y lectura para Tenerife; `build.py` la arma con el CSV y los textos de la carpeta |
 | `diagnostico/` | [01-territorio-poblacion-e-identidad.md](diagnostico/01-territorio-poblacion-e-identidad.md) | Territorio, corregimientos, población e identidad |
 | | [02-indicadores-sociales.md](diagnostico/02-indicadores-sociales.md) | Pobreza, salud, educación, agua, vivienda y servicios |
 | | [03-economia-ambiente-y-seguridad.md](diagnostico/03-economia-ambiente-y-seguridad.md) | Economía, río, riesgo, ambiente, conflicto y seguridad |
@@ -35,8 +35,8 @@ Todo lo que hay aquí es investigación con fuentes públicas, verificada por cr
 - **Investigación y verificación.** Cada tema lo investigó un agente con fuentes públicas (Registraduría, DANE, DNP, Contraloría, SECOP, Consejo de Estado, prensa nacional y regional). Otro agente revisó cada hallazgo contra fuentes independientes y lo marcó como confirmado, corregido, refutado, no verificable o en disputa. Los documentos usan solo lo que pasó esa revisión, o lo señalan.
 - **Preconteo y escrutinio.** Las votaciones son de preconteo, salvo que el texto diga escrutinio.
 - **Hechos y análisis.** Las secciones marcadas como «Análisis» son interpretación o propuesta, no hechos.
-- **Revisión cruzada.** Un pase final comparó los documentos entre sí para corregir contradicciones de cifras, fechas y nombres.
-- **Mapa interactivo.** Para verlo, sirve la carpeta por HTTP (`python3 -m http.server` dentro de `mapa-interactivo/`) y abre `index.html`. Si cambia el CSV, reconstrúyelo desde la raíz con `python3 mapa-interactivo/build.py`.
+- **Revisión cruzada.** Un pase final comparó los documentos entre sí. Las diferencias detectadas se anotan en las secciones «Por verificar» de los documentos, y puede quedar alguna sin corregir. Donde un documento contradiga los hechos confirmados por el equipo (lista «Ya resueltas por los hechos verificados» en [candidato/preguntas-pendientes.md](candidato/preguntas-pendientes.md)), prevalecen esos hechos.
+- **Mapa interactivo.** Para verlo, sirve la carpeta por HTTP (`python3 -m http.server` dentro de `mapa-interactivo/`) y abre `index.html`. Si cambian el CSV, `titulo.txt` o `secciones.html`, reconstrúyelo desde la raíz con `python3 mapa-interactivo/build.py`.
 
 ## Reglas del repositorio
 

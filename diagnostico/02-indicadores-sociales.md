@@ -160,7 +160,7 @@ Para 2026, El Callejero reportó 309 notificaciones de dengue en Tenerife al 8 d
 
 **Calidad del agua (IRCA del INS)** [26]: 11,1 (2021), 12,6 (2022), 4,2 (2023, sin riesgo), 9,8 (2024) y 5,4 (2025, riesgo bajo; Magdalena: 12,0). Solo hay dato urbano: la zona rural figura sin dato desde 2018, y entre 2013 y 2017 sus mediciones salieron «inviable sanitariamente». Entre 2011 y 2017 el IRCA urbano estuvo en riesgo alto (inviable sanitariamente en 2013).
 
-**Prestador.** Según la Superservicios, la Empresa Regional de Servicios Públicos S.A. E.S.P. (SEMSA) opera acueducto y alcantarillado desde el 1 de febrero de 2019; capta agua del río Magdalena con una barcaza flotante, y la concesión de aguas ante Corpomag figuraba «en trámite» [27]. En el RUPS (filas de 2021) SEMSA aparece operativa para acueducto y alcantarillado, la Unidad Municipal de Servicios Públicos aparece cancelada y no hay prestador de aseo operativo registrado [28].
+**Prestador.** Según la Superservicios, la Empresa Regional de Servicios Públicos S.A. E.S.P. (SEMSA) opera acueducto y alcantarillado desde el 1 de febrero de 2019; capta agua del río Magdalena con una barcaza flotante, y la concesión de aguas ante CORPAMAG figuraba «en trámite» [27]. En el RUPS (filas de 2021) SEMSA aparece operativa para acueducto y alcantarillado, la Unidad Municipal de Servicios Públicos aparece cancelada y no hay prestador de aseo operativo registrado [28].
 
 **Hallazgos de la Superservicios (informe de diciembre de 2021; periodo 2020 a octubre de 2021)** [27]:
 
@@ -228,7 +228,7 @@ MinTIC calcula la penetración con la serie de población anterior; con la vigen
 4. **Informalidad e ingresos.** Nueve de cada diez hogares con trabajo informal y nueve de cada diez registros del Sisbén en pobreza.
 5. **Vivienda y riesgo por el río.** Déficit cualitativo alto, pisos inadecuados en la mayoría de hogares rurales, un proyecto de vivienda inconcluso y familias expuestas a inundación y erosión.
 6. **Energía y conectividad.** Servicio eléctrico inestable por causas regionales y conectividad fija casi nula en los hogares.
-7. **Datos viejos.** Casi todo el diagnóstico estructural es de 2018 o 2021. Sin el Plan de Desarrollo vigente ni datos locales, hay riesgo de fijar metas sobre líneas base desactualizadas.
+7. **Datos viejos.** Casi todo el diagnóstico estructural es de 2018 o 2021. Sin cotejar las metas del Plan de Desarrollo vigente ni datos locales, hay riesgo de fijar metas sobre líneas base desactualizadas.
 
 ## Por verificar
 
@@ -255,12 +255,12 @@ MinTIC calcula la penetración con la serie de población anterior; con la vigen
 - Entrega de acueductos en Santa Inés y Real del Obispo en 2018, atribuida a Opinión Caribe: el artículo abierto (15 de julio de 2019) no menciona a Tenerife.
 - Inclusión de Tenerife en la convocatoria departamental de mejoramiento de vivienda 2026: vista solo en resultados de búsqueda.
 
-**Vacíos de información:** Plan de Desarrollo Municipal 2024-2027 (no se pudo leer el sitio de la Alcaldía); analfabetismo de personas de 15 años o más; Saber 11 de 2023 a 2025; mortalidad infantil posterior a 2020; afiliados por EPS y acceso a especialistas; finanzas de la ESE; calidad del agua rural; proyectos recientes del Plan Departamental de Aguas; gas natural; transporte escolar; dengue y desnutrición de 2025; estado actual de las 308 viviendas; beneficiarios de Colombia Mayor, Renta Ciudadana y otras transferencias; discapacidad después de 2019; usuarios de energía; déficit habitacional posterior a 2018; población víctima.
+**Vacíos de información:** metas sociales del Plan de Desarrollo Municipal 2024-2027 (publicado en <https://tenerifemagdalena.micolombiadigital.gov.co/sites/tenerifemagdalena/content/files/000241/12004_doc20240830wa0036-2.pdf>; no se cotejaron con estos indicadores); analfabetismo de personas de 15 años o más; Saber 11 de 2023 a 2025; mortalidad infantil posterior a 2020; afiliados por EPS y acceso a especialistas; finanzas de la ESE; calidad del agua rural; proyectos recientes del Plan Departamental de Aguas; gas natural; transporte escolar; dengue y desnutrición de 2025; estado actual de las 308 viviendas; beneficiarios de Colombia Mayor, Renta Ciudadana y otras transferencias; discapacidad después de 2019; usuarios de energía; déficit habitacional posterior a 2018; población víctima.
 
 ## Preguntas para el equipo de campaña
 
 1. ¿Quién presta hoy acueducto, alcantarillado y aseo en la cabecera y en cada corregimiento, y cuántas horas al día llega el agua? Se puede confirmar con la Alcaldía, la Personería o el prestador.
-2. ¿Tiene el equipo el Plan de Desarrollo 2024-2027 y sus informes de seguimiento o rendición de cuentas, para contrastar sus metas con estos indicadores?
+2. ¿Tiene el equipo los informes de seguimiento o de rendición de cuentas del Plan de Desarrollo 2024-2027, para contrastar el avance de sus metas con estos indicadores?
 3. ¿En qué estado están, en terreno, las 308 viviendas del Fondo Adaptación y los acueductos rurales de Real del Obispo y Santa Inés?
 4. ¿Qué cifra de población usará la campaña? Este documento recomienda la serie DANE vigente (14.511 en 2026).
 5. ¿Hay transporte escolar para los estudiantes rurales y cuántos lo usan? ¿Hay quejas sobre el PAE?

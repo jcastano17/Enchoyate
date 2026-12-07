@@ -7,9 +7,9 @@ Elaborado solo con fuentes públicas (Registraduría, a través de La República
 ## Resumen en 5 puntos
 
 1. **Ningún partido manda en el Magdalena.** La U tiene 7 de las 30 alcaldías y el Partido Conservador, 6; les siguen el Liberal y Cambio Radical, con 4 cada uno. De las 7 de la U, 5 son con aval propio y 2 en coalición. Veintiún alcaldes ganaron con el aval de un solo partido, 5 en coalición o coaval y 2 solo con firmas; en Ariguaní y El Banco la forma del aval está por confirmar. Es un cálculo propio sobre la tabla de alcaldías, con las reglas del [mapa interactivo](../mapa-interactivo/).
-2. **Fuerza Ciudadana ganó la Gobernación, aunque no tiene personería jurídica.** María Margarita Guerra ganó la elección atípica del 23-nov-2025 con el 56,05 %, al frente de una coalición de Fuerza Ciudadana con el Partido Ecologista y Comunes. El Consejo de Estado confirmó su elección el 2-oct-2026, y gobierna lo que resta del periodo, hasta el 31-dic-2027 [1][2][3]. Fuerza Ciudadana perdió la personería en marzo de 2024 [4]. Su líder, Carlos Caicedo, está detenido en España desde el 27-nov-2026 por una orden de captura por presuntos delitos sexuales, que él rechaza; además, el 2-dic-2026 el Tribunal Superior de Bogotá confirmó en segunda instancia su condena en el caso de los puestos de salud [5][6][7].
-3. **El liberalismo es la primera fuerza en el Congreso, en el Magdalena y en Tenerife.** Las cinco curules de Cámara quedaron en cinco listas distintas: Liberal, Centro Democrático, Pacto Histórico, Coalición Demócrata Amplia por la Paz y Conservador. La U y Fuerza Ciudadana se quedaron sin curul [8][9]. En Tenerife, el Liberal sacó el 34,59 % en Cámara y el 28,00 % en Senado; en el Senado, la U fue segunda, con el 19,58 % [10][11].
-4. **Tenerife y el Magdalena votaron por Cepeda; el país eligió a De la Espriella.** Iván Cepeda ganó la segunda vuelta en el departamento (57,02 %) y en Tenerife (57,82 %) [12][13]. Abelardo de la Espriella (Defensores de la Patria) ganó en el país y es presidente desde el 7-ago-2026. La U, el Liberal, el Conservador y Cambio Radical se declararon partidos de gobierno [14][15].
+2. **Fuerza Ciudadana ganó la Gobernación, aunque no tiene personería jurídica.** María Margarita Guerra ganó la elección atípica del 23-nov-2025 con el 56,05 %, al frente de una coalición de Fuerza Ciudadana con el Partido Ecologista y Comunes. El Consejo de Estado confirmó su elección el 2-oct-2026, y gobierna lo que resta del periodo, hasta el 31-dic-2027 [1][2][3]. Fuerza Ciudadana perdió la personería en marzo de 2024 [4]. Su líder, Carlos Caicedo, está detenido en España desde el 27-nov-2026 por una orden de captura por presuntos delitos sexuales, que él rechaza; en ese proceso rige la presunción de inocencia. Además, el 2-dic-2026 el Tribunal Superior de Bogotá confirmó en segunda instancia su condena en el caso de los puestos de salud, que no consta en firme: según El Callejero, aún cabe casación [5][6][7][45][46].
+3. **El liberalismo fue la lista más votada al Congreso en el Magdalena y en Tenerife.** Las cinco curules de Cámara quedaron en cinco listas distintas: Liberal, Centro Democrático, Pacto Histórico, Coalición Demócrata Amplia por la Paz y Conservador. La U y Fuerza Ciudadana se quedaron sin curul [8][9]. En Tenerife, el Liberal sacó el 34,59 % en Cámara y el 28,00 % en Senado; en el Senado, la U fue segunda, con el 19,58 % [10][11].
+4. **Tenerife y el Magdalena votaron por Cepeda; el país eligió a De la Espriella.** Iván Cepeda ganó la segunda vuelta en el departamento (57,02 %) y en Tenerife (57,82 %) [12][13]. Abelardo de la Espriella (Defensores de la Patria) ganó en el país y es presidente desde el 7-ago-2026. Según Infobae, la U, el Liberal, el Conservador y Cambio Radical se declararon partidos de gobierno [14][15].
 5. **Para la campaña de Encho Ledesma, la primera variable es jurídica.** La alcaldía de Tenerife es de la U: Jorge Mercado le ganó por 256 votos al liberal Alexander Roncallo y no puede reelegirse [16][17]. Encho fue elegido concejal por la U en 2019 y en 2023 [18][19]. Según el equipo de campaña, ya no es concejal, pero no se conocen las fechas de su renuncia ni de su aceptación. Si la renuncia se hizo efectiva a más tardar el 29-jun-2026, puede buscar el aval de otro partido; si fue después, la ruta segura es la U [20][21]. Ver el [análisis](#análisis-lectura-del-mapa-para-la-campaña-de-encho) y [alternativas de partido](alternativas-de-partido.md).
 
 ## Cómo leer este documento
@@ -26,7 +26,7 @@ Elaborado solo con fuentes públicas (Registraduría, a través de La República
 
   Las tablas de alcaldías se generan con un script a partir de [datos/alcaldes-magdalena-2024-2027.csv](../datos/alcaldes-magdalena-2024-2027.csv), con la clasificación de `mapa-interactivo/build.py`.
 - **Subregiones.** Se usan las cinco del Plan Departamental de Extensión Agropecuaria (PDEA) 2024-2027, que son también las del CSV: Santa Marta, Norte, Río, Centro y Sur [23]. Tenerife está en Centro.
-- **Documentos relacionados.** [Perfil público del candidato](../candidato/perfil-publico.md), [historia electoral de Tenerife](historia-electoral.md), [panorama político 2027](panorama-politico-2027.md), [alternativas de partido](alternativas-de-partido.md), [marco legal y calendario 2027](../legal/marco-legal-y-calendario-2027.md) y [territorio, población e identidad](../diagnostico/01-territorio-poblacion-e-identidad.md). Las contradicciones con ellos están en [Por verificar](#por-verificar).
+- **Documentos relacionados.** [Perfil público del candidato](../candidato/perfil-publico.md), [historia electoral de Tenerife](historia-electoral.md), [panorama político 2027](panorama-politico-2027.md), [alternativas de partido](alternativas-de-partido.md), [marco legal y calendario 2027](../legal/marco-legal-y-calendario-2027.md) y [territorio, población e identidad](../diagnostico/01-territorio-poblacion-e-identidad.md). Lo que queda por cotejar con ellos está en [Por verificar](#por-verificar).
 
 ## Gobernación y Asamblea
 
@@ -38,7 +38,7 @@ Elaborado solo con fuentes públicas (Registraduría, a través de La República
 | 8-may-2025 | El Consejo de Estado anula la elección de Martínez por doble militancia: en un acto público del 21-sep-2023 pidió el voto por dos candidatas de la U, a la Asamblea y a un concejo, cuando Fuerza Ciudadana tenía listas propias | [26][27] |
 | 30-jul-2025 | La nulidad queda en firme; la secretaria del Interior, Ingris Padilla, asume como gobernadora encargada | [28] |
 | 25-sep-2025 | El Decreto 1024 convoca una elección atípica para lo que resta del periodo 2024-2027 | [3] |
-| 23-nov-2025 | Atípica: María Margarita Guerra (coalición de Fuerza Ciudadana con el Partido Ecologista y Comunes) gana con 188.380 votos (56,05 %). Rafael Noya («En el Magdalena cabemos todos») saca 124.291 (36,91 %); Miguel Martínez Olano (coalición ALMA), 16.433 (4,88 %), y Luis Santana (Dignidad y Compromiso), el 0,66 %. Participación: 31,23 %. En el escrutinio, Guerra suma 188.722 votos | [1][29][30] |
+| 23-nov-2025 | Atípica: María Margarita Guerra (coalición de Fuerza Ciudadana con el Partido Ecologista y Comunes) gana con 188.380 votos (56,05 %). Rafael Noya («En el Magdalena cabemos todos») saca 124.291 (36,91 %); Miguel Martínez Olano (coalición ALMA), 16.433 (4,88 %), y Luis Santana (Dignidad y Compromiso), el 0,66 %. Las cifras publicadas no cuadran entre sí, probablemente porque mezclan boletines distintos: con el total que implican los 188.380 votos y el 56,05 % de Guerra, Noya tendría el 36,98 %; con el que implican los porcentajes de Noya y de Martínez Olano, Guerra tendría el 55,94 % (cálculo propio). Participación: 31,23 %. En el escrutinio, Guerra suma 188.722 votos | [1][29][30] |
 | 2-oct-2026 | La Sección Quinta del Consejo de Estado niega, en única instancia, las demandas de nulidad contra la elección de Guerra, presentadas por Mercedes Olano Rodríguez y Miguel «el Mono» Martínez Olano | [2] |
 | 13-oct-2026 | El Tribunal Administrativo del Magdalena niega en primera instancia la pérdida de investidura de Guerra que pidió Martínez Olano; tuvo en cuenta que su renuncia a la Asamblea se aceptó el 2-oct-2025, antes de su inscripción | [31] |
 
@@ -106,7 +106,7 @@ Fuentes: votos [50]; composición de las listas, reparto y elegidos [25][51]; ac
 |---|---:|---:|---:|---|
 | Liberal | 117.657 | 20,77 | 1 | Kelyn Johana González Duarte (reelegida) |
 | Centro Democrático | 100.647 | 17,76 | 1 | Chadán Francisco Rosado Taylor |
-| Pacto Histórico | 90.573 | 15,99 | 1 | José Felipe Hernández Polo (lista cerrada) |
+| Pacto Histórico | 90.573 | 15,99 | 1 | José Felipe Hernández (lista cerrada) |
 | Coalición Demócrata Amplia por la Paz (Partido Demócrata, La Fuerza y ADA) | 84.298 | 14,88 | 1 | Elizabeth Sabina Molina Campo (del Partido Demócrata, según el directorio de la Cámara) |
 | Conservador | 67.037 | 11,83 | 1 | Franklin del Cristo Lozano de la Ossa |
 | Coalición de Fuerza Ciudadana | 51.592 | 9,11 | 0 | — |
@@ -227,7 +227,7 @@ Notas:
 
 Notas:
 
-- **Sitionuevo**. Novedades: Elección de 2023 anulada por doble militancia: la Sección Quinta del Consejo de Estado (7-nov-2024) consideró probado que apoyó en público a un candidato al concejo del Centro Democrático mientras su partido tenía lista; la nulidad quedó en firme en ene-2026 y se canceló su credencial (feb-2026). La gobernadora designó una alcaldesa encargada y convocó una elección atípica (Decreto 207 del 23-feb-2026). El 19-abr-2026 Navarro volvió a ganar, con aval Conservador: 9.027 votos (59,84 %) frente a 5.744 (38,08 %) de Karen Gutiérrez, esta vez por el Partido de la U (preconteo). En jun-2026 una tutela ordenó al CNE decidir solicitudes para revocar su inscripción; a 15-jul-2026 seguía en el cargo y no se encontró la decisión [76][113][114][115][116][117][118][77][119][120].
+- **Sitionuevo**. Novedades: Elección de 2023 anulada por doble militancia: la Sección Quinta del Consejo de Estado (7-nov-2024) consideró probado que apoyó en público a candidatos al concejo del Centro Democrático mientras su partido tenía lista; la nulidad quedó en firme en ene-2026 y se canceló su credencial (feb-2026). La gobernadora designó una alcaldesa encargada y convocó una elección atípica (Decreto 207 del 23-feb-2026). El 19-abr-2026 Navarro volvió a ganar, con aval Conservador: 9.027 votos (59,84 %) frente a 5.744 (38,08 %) de Karen Gutiérrez, esta vez por el Partido de la U (preconteo). En jun-2026 una tutela ordenó al CNE decidir solicitudes para revocar su inscripción; a 15-jul-2026 seguía en el cargo y no se encontró la decisión [76][113][114][115][116][117][118][77][119][120].
 - **Remolino**. Novedades: Sin cambios de titular. Margen de 79 votos, el más estrecho en votos de los 30. El Tribunal negó la nulidad por presunta doble militancia (10-sep-2024) porque la U no tenía candidato a la Gobernación, y la Sección Quinta confirmó (nov-2024). Un juzgado lo sancionó por desacato (may-2025); no se verificaron los efectos. Elegido en mar-2026 representante de los alcaldes ante el Consejo Directivo de Corpamag [121][122][123][108].
 - **Pivijay**. Aval según las fuentes: GSC Pivijay Somos Todos; Cambio Radical [125]. Novedades: Sin cambios de titular. Según Caracol Radio (5-ago-2026) y Opinión Caribe (6-ago-2026), el exjefe paramilitar Saúl Severini lo señaló ante la JEP como firmante del pacto de Pivijay de 2001 entre políticos y paramilitares; ambos medios lo presentan como testimonio, no se reporta proceso formal contra el alcalde y no publicaron su versión [126][127].
 - **Salamina**. Novedades: Sin cambios de titular. Demanda de nulidad rad. 2023-00303 admitida el 25-ene-2024; no se encontró fallo. Según Diario La Libertad, en feb-2026 se presentó una queja ante la Procuraduría Provincial de Barranquilla por un contrato de cámaras de seguridad; no se conoce decisión [131][132].
@@ -298,7 +298,7 @@ Once de las 29 alcaldías comparables se decidieron por menos de 5 puntos (cálc
 ### Doble militancia: los precedentes del Magdalena
 
 - **Gobernación.** El Consejo de Estado anuló el 8-may-2025 la elección de Rafael Martínez porque apoyó a candidatas de la U [26][27].
-- **Sitionuevo.** La Sección Quinta anuló el 7-nov-2024 la elección de Alfredo Navarro, elegido por el Partido Demócrata. Consideró probado que apoyó en público a un candidato al concejo del Centro Democrático mientras su partido tenía lista. En primera instancia, el Tribunal Administrativo del Magdalena había negado la nulidad (10-jul-2024), fecha que confirma la sentencia SU-040 de 2026 de la Corte Constitucional (ver [alternativas de partido](alternativas-de-partido.md)). La nulidad quedó en firme en enero de 2026, y Navarro ganó la atípica del 19-abr-2026 con aval conservador [76][114][77].
+- **Sitionuevo.** La Sección Quinta anuló el 7-nov-2024 la elección de Alfredo Navarro, elegido por el Partido Demócrata. Consideró probado que apoyó en público a candidatos al concejo del Centro Democrático mientras su partido tenía lista. En primera instancia, el Tribunal Administrativo del Magdalena había negado la nulidad (10-jul-2024), fecha que confirma la sentencia SU-040 de 2026 de la Corte Constitucional (ver [alternativas de partido](alternativas-de-partido.md)). La nulidad quedó en firme en enero de 2026, y Navarro ganó la atípica del 19-abr-2026 con aval conservador [76][114][77].
 - **Remolino.** El Tribunal Administrativo del Magdalena negó la nulidad por presunta doble militancia del alcalde (10-sep-2024), porque la U no tenía candidato a la Gobernación. La Sección Quinta confirmó la decisión en noviembre de 2024 [122].
 
 ## Fuerza de los partidos
@@ -447,7 +447,7 @@ Esta sección resume cómo describen los medios a los grupos políticos del depa
   - Diario La Libertad interpretó un baile entre Pinedo y Guerra, en julio de 2026, como una «reconciliación política» [195].
 - **En Tenerife.**
   - Según El Informador, en mayo de 2024 la mayoría del Concejo la formaban, entre otros, Encho Ledesma y concejales de AICO, Fuerza Ciudadana, La Fuerza de la Paz y la U. Los partidos salen de cruzar los nombres con las listas de 2023 [196][19].
-  - En 2025, Encho presidía el Concejo y la mayoría respaldaba al alcalde Mercado [197].
+  - Según una columna de El Informador (19-sep-2025), en 2025 Encho presidía el Concejo y la mayoría respaldaba al alcalde Mercado; no se halló el acta de elección de la mesa directiva [197].
   - En 2026 preside el Concejo Pedro Quintana [198], elegido en 2023 por Fuerza Ciudadana según la [historia electoral](historia-electoral.md).
   - Según esa historia electoral, el Concejo 2024-2027 se eligió así: Liberal, 3 curules, más la curul de oposición; La Fuerza de la Paz, 2; Fuerza Ciudadana, 2; la U, 2, y AICO, 1 [19].
 
@@ -503,7 +503,7 @@ El calendario completo y las reglas de inscripción están en el [marco legal y 
 
 ### Primero, la fecha de la renuncia
 
-Encho fue elegido concejal por la U en 2019 (386 votos, 4,61 %) y en 2023 (400 votos, 4,52 %, segundo de la lista) [18][19]. Figura como concejal en el acta de instalación de 2020 [209] y en el Plan de Desarrollo 2024-2027, que lo escribe «Edindon Ledesma» [210], y presidió el Concejo en 2025 [197].
+Encho fue elegido concejal por la U en 2019 (386 votos, 4,61 %) y en 2023 (400 votos, 4,52 %, segundo de la lista) [18][19]. Figura como concejal en el acta de instalación de 2020 [209] y en el Plan de Desarrollo 2024-2027, que lo escribe «Edindon Ledesma» [210], y, según una columna de El Informador, presidió el Concejo en 2025; no se halló el acta de la mesa directiva [197].
 
 El equipo de campaña informó el 3-dic-2026 que ya no es concejal. No hay fuente pública de esa renuncia, ni de su fecha, ni del acto que la aceptó.
 
@@ -525,12 +525,12 @@ En los dos escenarios, la Ley 1475 prohíbe a quien aspira a un cargo de elecci�
   - Pero perdió su curul en Cámara. En el Concejo de Tenerife cayó del 31,04 % de 2019 al 16,37 % de 2023 [18][19], y en la Asamblea de 2023 sacó el 7,93 % en el municipio [56].
   - Su fuerza local de 2026 estuvo en el Senado: 19,58 %, con Chagüi como el candidato más votado [11].
   - En la atípica de Sitionuevo, su candidata perdió frente al alcalde que se pasó al Conservador [77].
-- **El Liberal.** Es la primera fuerza en el Congreso en Tenerife y en el Centro. Fue segundo en 8 alcaldías en 2023, entre ellas la de Tenerife, donde Roncallo perdió por 256 votos [10][16]. Su estructura en Tenerife se asocia en la prensa con Kelyn González (ver [Por verificar](#por-verificar)).
+- **El Liberal.** Encabezó el voto al Congreso en Tenerife (Cámara y Senado) y el de Cámara en el Centro. Fue segundo en 8 alcaldías en 2023, entre ellas la de Tenerife, donde Roncallo perdió por 256 votos [10][16]. Su estructura en Tenerife se asocia en la prensa con Kelyn González (ver [Por verificar](#por-verificar)).
 - **El Conservador.** Sacó el 24,53 % en la Cámara de 2026 en Tenerife, sin haber tenido lista en 2022 [10][66]. Tiene 6 alcaldías en el departamento. En Sitionuevo dio el aval con el que volvió a ganar un alcalde cuya elección se había anulado [77].
 - **Fuerza Ciudadana.** En Tenerife sacó el 10,47 % en Cámara y el 18,38 % en la Asamblea de 2023, y tiene dos concejales [10][56][19]. La gobernadora es de su coalición, pero el movimiento no tiene personería y su líder afronta procesos judiciales en Colombia y en España.
 - **La Fuerza (antes La Fuerza de la Paz).** Fue la segunda lista al Concejo de Tenerife en 2023 (20,29 %) y tiene dos concejales [19]. Según El Nuevo Siglo, perdió la personería en 2026 [42].
 - **Margen.** Las elecciones de alcalde de Tenerife se deciden por pocos cientos de votos: 256 en 2023, con una participación del 81,89 %, la más alta de las 30 alcaldías en el preconteo [16]. Con esos márgenes, bloques como el conservador o el de Fuerza Ciudadana pesan más que su tamaño.
-- **Alineación nacional.** La U, el Liberal, el Conservador y Cambio Radical son partidos de gobierno [15], mientras Tenerife votó en un 57,82 % por Cepeda [13]. La gobernadora, elegida por la coalición de Fuerza Ciudadana, ha expresado disposición a trabajar con el presidente [35][36].
+- **Alineación nacional.** Según Infobae, la U, el Liberal, el Conservador y Cambio Radical son partidos de gobierno [15], mientras Tenerife votó en un 57,82 % por Cepeda [13]. La gobernadora, elegida por la coalición de Fuerza Ciudadana, ha expresado disposición a trabajar con el presidente [35][36].
 
 ### Qué conviene seguir
 
@@ -547,7 +547,6 @@ En los dos escenarios, la Ley 1475 prohíbe a quien aspira a un cargo de elecci�
 
 - **Renuncia al Concejo.** Faltan las fechas de radicación y aceptación de la renuncia de Encho, y el acto administrativo que la aceptó. Es el dato que define el escenario A o B.
 - **Su curul.** No se halló quién ocupa hoy su curul. El siguiente más votado de la lista de la U en 2023 fue Arnaldo Martínez Villamizar, con 302 votos [19]; si el Concejo aceptó la renuncia, él sería el llamado a ocupar la vacante (art. 134 de la Constitución; ver [alternativas de partido](alternativas-de-partido.md)). El Informador lo nombra, junto con Encho, en el bloque que aprobó la creación de Edesma en 2024, pero en esa misma lista cita a tres concejales de la U cuando la U tiene dos curules: puede ser un reemplazo temporal o un error del medio [156]. Su acta de posesión, si existe, ayudaría a fechar la renuncia.
-- **Contradicción con el perfil público.** El [perfil público](../candidato/perfil-publico.md) dice que es concejal de la U y que no hay evidencia de renuncia; el equipo de campaña informa que ya no lo es. Hay que actualizar el perfil cuando se tenga el acto de aceptación.
 - **Notas de El Informador.** Su papel en la mayoría del Concejo y las polémicas que le atribuye ese medio vienen de una sola fuente, con tono editorial [196][197][156]. Las polémicas son la elección de la personera en 2024, la empresa Edesma y la denuncia por los honorarios de concejales de oposición en 2025. Según ese medio (11-ago-2026), la Fiscalía investigaría la creación de Edesma; no se halló comunicado de la Fiscalía ni se reportan imputaciones o investigaciones individuales contra los concejales.
 
 **Tenerife**
@@ -559,7 +558,7 @@ En los dos escenarios, la Ley 1475 prohíbe a quien aspira a un cargo de elecci�
 - **Grupo liberal en Tenerife.** Ninguno de estos datos se confirmó con otra fuente:
   - El Informador (8-oct-2024) describe al exalcalde Andrés del Portillo como «principal líder del grupo Rojo en Tenerife», con Kelyn González como «jefa política» [212].
   - Las2orillas llama a Rodrigo Roncallo «exrepresentante y exalcalde», sin precisar de dónde [213].
-- **Atípica de 2021.** La [historia electoral](historia-electoral.md) da 4.139 votos al segundo (margen de 219), igual que Radio Nacional [208], y el [panorama político 2027](panorama-politico-2027.md), 4.130 (margen de 228). No se halló el resultado oficial.
+- **Atípica de 2021.** La [historia electoral](historia-electoral.md) y el [panorama político 2027](panorama-politico-2027.md) dan 4.139 votos al segundo (margen de 219), igual que Radio Nacional [208]; según el panorama, la nota de El Heraldo da 4.130 y tiene errores internos. No se halló el resultado oficial.
 
 **Alcaldías del departamento**
 
@@ -582,6 +581,7 @@ En los dos escenarios, la Ley 1475 prohíbe a quien aspira a un cargo de elecci�
   - No se sabe a quién reemplazó Yulieth Pacheco [53].
   - El [panorama político 2027](panorama-politico-2027.md) dice, citando a Las2orillas, que Rafael Noya perdió la curul por no renunciar a tiempo al MAIS. No se encontró la decisión.
   - Que en 2027 se elijan 13 diputados solo lo dice un columnista [205].
+- **Votos de la atípica de 2025.** Los votos y porcentajes publicados de Guerra, Noya y Martínez Olano no cuadran entre sí (ver la [cronología de la Gobernación](#gobernación-2024-2027)). Falta tomarlos de un mismo boletín o del escrutinio.
 - **Distanciamiento entre Guerra y Fuerza Ciudadana.** Opinión Caribe enmarcó su reacción a la detención de Caicedo en un distanciamiento político del movimiento [37]; no hay otra fuente.
 - **Magda Karina Alarcón.** El Informador la describía en octubre como secretaria de Salud de la gobernadora [206]. Según Opinión Caribe, el 27-oct-2026 la gobernadora posesionó a Carol Dau Escobar como secretaria seccional de Salud; la nota no menciona a Alarcón ni explica el cambio [216].
 - **Caicedo.** La pena confirmada es de 9 años y 9 meses según Opinión Caribe y El Callejero; Hoy Diario la titula como de 9 años y en el texto da 9 años y 7 meses y 9 años y 8 meses. Falta saber si se interpuso casación [7][45][46].
@@ -589,12 +589,7 @@ En los dos escenarios, la Ley 1475 prohíbe a quien aspira a un cargo de elecci�
 
 **Contradicciones con otros documentos del repositorio**
 
-- **[Panorama político 2027](panorama-politico-2027.md).**
-  - Trata como «supuesta» la condena de Caicedo, que el Tribunal Superior de Bogotá confirmó el 2-dic-2026 [7].
-  - Dice que no se verificó que la U integrara SUMA; el escrutinio recogido en Wikipedia la lista como coalición de la U, Alianza Verde, Nuevo Liberalismo y MIRA [8].
-  - Dice que no se sabe si Encho fue concejal en 2020-2023; el acta de instalación de 2020 lo incluye [209].
-- **[Historia electoral](historia-electoral.md).** Da a Guerra el 56,06 %, la cifra de El Tiempo. Blu Radio, el mapa interactivo y este documento usan el 56,05 % [1].
-- **[Marco legal y calendario 2027](../legal/marco-legal-y-calendario-2027.md).** Dice que no se verificó si Encho es concejal ni por qué partido fue elegido. Los resultados de 2019 y 2023 lo confirman como concejal elegido por la U [18][19].
+- Las diferencias que se habían señalado con el [panorama político 2027](panorama-politico-2027.md) (condena de Caicedo, coalición SUMA y Concejo 2020-2023), la [historia electoral](historia-electoral.md) (porcentaje de Guerra) y el [marco legal y calendario 2027](../legal/marco-legal-y-calendario-2027.md) (partido por el que fue elegido Encho) ya están corregidas en esos documentos.
 
 ## Preguntas para el equipo de campaña
 

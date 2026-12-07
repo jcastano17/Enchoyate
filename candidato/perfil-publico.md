@@ -6,11 +6,11 @@ Documento elaborado con fuentes públicas (documentos del Concejo y la Alcaldía
 
 ## Resumen en 5 puntos
 
-1. **Identidad: certeza alta, pero de un solo medio.** «Encho» es Edinson de Jesús Ledesma Marenco, concejal de Tenerife por el Partido de la U. Dos piezas de El Informador unen apodo, nombre, partido y cargo [1][2]; documentos oficiales confirman nombre, partido y curul [3][6][8].
+1. **Identidad confirmada.** «Encho» es Edinson de Jesús Ledesma Marenco (grafía oficial «Edinson»), como confirmó el equipo de campaña el 3-dic-2026. Fue concejal de Tenerife por el Partido de la U en 2020-2023 y desde 2024 hasta una renuncia cuya fecha está por confirmar; según el equipo, hoy ya no lo es. En prensa, el apodo solo consta en dos piezas de El Informador, que unen apodo, nombre, partido y cargo [1][2]; documentos oficiales confirman nombre, partido y curul [3][6][8].
 2. **Dos periodos como concejal de la U.** Fue elegido en 2019 con 386 votos (4,61 %) y en 2023 con 400 (4,52 %, preconteo) [4][3]. El acta de instalación de 2020 y el Plan de Desarrollo 2024-2027 lo listan como concejal [6][8].
-3. **Rol actual: mayoría del alcalde Jorge Mercado Botero, también de la U.** Según El Informador, presidió el Concejo en 2025 [1]; en 2024 lo presidió Roberto Angulo y en 2026 Pedro Quintana Hernández [8][10]. Ninguna fuente posterior a junio de 2026 habla de su situación.
+3. **Situación actual: ya no es concejal, según el equipo de campaña (3-dic-2026).** Faltan la fecha en que surtió efectos su renuncia a la curul y la de su aceptación; no hay fuente pública sobre ninguna de las dos. Desde 2024 y mientras ocupó la curul, estuvo en la mayoría del alcalde Jorge Mercado Botero, también de la U, según El Informador [11]. Ese medio dice que presidió el Concejo en 2025 (no se halló el acta) [1]; en 2024 lo presidió Roberto Angulo y en 2026 Pedro Quintana Hernández [8][10].
 4. **Cuatro polémicas, un solo medio, ningún proceso conocido en su contra.** El Informador lo vincula con la elección de la personera, las plantas fotovoltaicas y la empresa Edesma (2024), y con el no pago de honorarios a la oposición (2025) [11][2][12][1]. Las denuncias citadas son contra terceros o están ante la Personería.
-5. **Plazos en curso.** Elecciones el 31-oct-2027; inscripciones del 30-jun al 31-jul-2027 [30][31]. Para aspirar por otro partido debía renunciar a la curul hacia el 30-jun-2026 [26][32], y no hay evidencia de que lo hiciera. La ventana de inhabilidades se abrió el 31-oct-2026 [28][32]. Sin contratos en SECOP [25] ni redes verificadas; «Enchóyate» no aparece en fuentes públicas.
+5. **Plazos en curso.** Elecciones el 31-oct-2027; inscripciones del 30-jun al 31-jul-2027 [30][31]. Para aspirar por otro partido, su renuncia a la curul debía surtir efectos a más tardar el 29-jun-2026, doce meses antes del primer día de inscripciones (Ley 1475, art. 2 [26]; fallo Facatativá del Consejo de Estado, 22-jul-2021, recogido en el [marco legal](../legal/marco-legal-y-calendario-2027.md)). Según el equipo, ya no es concejal, pero faltan las fechas de efectos y de aceptación de la renuncia. Si surtió efectos a tiempo (escenario A), puede buscar otro aval; si no (escenario B), la ruta segura es el aval de la U. La ventana de inhabilidades se abrió el 31-oct-2026 [28][32]. Sin contratos en SECOP [25] ni redes verificadas; «Enchóyate» no aparece en fuentes públicas.
 
 ## Identidad y nivel de certeza
 
@@ -23,8 +23,8 @@ Documento elaborado con fuentes públicas (documentos del Concejo y la Alcaldía
 | Édison «Encho» Ledesma Marenco, «del partido de la U» | El Informador, 8-oct-2024 | [2] |
 | Edinson Ledesma, «conocido popularmente en su municipio como "Encho"» | El Informador, 19-sep-2025 | [1] |
 
-- **Certeza alta:** la columna de 2024 une apodo, apellidos y partido [2]; la de 2025, apodo, nombre y presidencia del Concejo [1]. Es el único «Ledesma Marenco» de las listas de la U en 2019 y 2023 [4][3].
-- **Matiz:** el apodo solo consta en El Informador, en una columna sin firma y otra de Rubén Peña Noriega [2][1].
+- **Confirmada:** el equipo de campaña confirmó el 3-dic-2026 que «Encho» es Edinson de Jesús Ledesma Marenco. En prensa, la columna de 2024 une apodo, apellidos y partido [2] y la de 2025, apodo, nombre y presidencia del Concejo [1]. Es el único «Ledesma Marenco» de las listas de la U en 2019 y 2023 [4][3].
+- **En fuentes públicas,** el apodo solo consta en El Informador, en una columna sin firma y otra de Rubén Peña Noriega [2][1].
 - **Grafía oficial:** «Edinson» [3][6][7]. **Homónimo:** Alexander Ledesma Marenco, candidato al Concejo en 2023 por AICO (1 voto) [3].
 
 ## Trayectoria electoral
@@ -66,15 +66,15 @@ En la Alcaldía, la U ganó en 2019 con Freddy Ramos (4.395 votos frente a 4.114
 
 En 2022 presidió Ángela Buelvas [7]; no hay dato de 2021. La mesa se elige por un año y nadie puede repetir en periodos consecutivos [27].
 
-> **Análisis.** En 2020 aparece con los otros dos concejales de la U y Roberto Angulo, que demandaron a la mesa liberal [13]; en 2022 fue el único voto disidente [7]. Desde 2024 está en la mayoría del alcalde, otra vez junto a Angulo [11]. No se halló ningún proyecto de acuerdo, debate o propuesta suya: su perfil público es de bancada, no programático.
+> **Análisis.** En 2020 aparece con los otros dos concejales de la U y Roberto Angulo, que demandaron a la mesa liberal [13]; en 2022 fue el único voto disidente [7]. Desde 2024 y hasta dejar la curul estuvo en la mayoría del alcalde, otra vez junto a Angulo [11]. No se halló ningún proyecto de acuerdo, debate o propuesta suya: su perfil público es de bancada, no programático.
 
-## Rol actual
+## Rol en el Concejo hasta su renuncia
 
-Concejal 2024-2027 por la U [3][8], en la mayoría afín al alcalde según El Informador, que en 2024 lo presentó como el concejal más cercano a Mercado («al único que tiene pechichón») [11][2][1].
+Fue elegido concejal 2024-2027 por la U [3][8]. Según el equipo de campaña (3-dic-2026), ya no es concejal; no hay fuente pública sobre la fecha de su renuncia, la de su aceptación ni quién ocupa hoy la curul (ver «Por verificar»). Mientras la ocupó, estuvo en la mayoría afín al alcalde según El Informador, que en 2024 lo presentó como el concejal más cercano a Mercado («al único que tiene pechichón») [11][2][1].
 
 | Bloque según El Informador | Concejales del PDM (lista en 2023) |
 |---|---|
-| Mayoría (may-2024) | Roberto Angulo, presidente en 2024 (AICO); Edinson Ledesma y Efrén Díaz (U); Pedro Quintana y Andrés Pérez (Fuerza Ciudadana); Freddy Arrieta (La Fuerza de la Paz) |
+| Mayoría (may-2024) | Roberto Angulo, presidente en 2024 (AICO); Edinson Ledesma y Efrén Díaz (U); Pedro Quintana y Román Andrés Pérez Rivera (Fuerza Ciudadana); Fredy Enrique Arrieta Mejía (La Fuerza de la Paz) |
 | Oposición (sep-2025) | Ángela Buelvas, Juan Quintana y Yesith Padilla (Liberal); Jorge Anaya (La Fuerza de la Paz) |
 | Renuncia (may-2024) | Alexander Roncallo (Liberal, segundo en la Alcaldía) |
 
@@ -84,7 +84,7 @@ Fuentes: [8][3][11][1][9]. En octubre de 2024 El Informador escribió que Fuerza
 
 - No hay cuentas verificadas: los dos perfiles de Facebook que muestran los buscadores no abren sin sesión (ver «Por verificar»).
 - No se hallaron cuentas atribuibles en Instagram, TikTok, X ni YouTube, ni rastro de «Enchóyate» en buscadores, redes o prensa.
-- En 1.045 de las 1.249 publicaciones de la Alcaldía de 2020 a 2026, revisadas a texto completo, no aparece su nombre; solo figura en el acta 085, adjunta en PDF [37][7].
+- De las 1.249 publicaciones de la Alcaldía de 2020 a 2026, se revisaron a texto completo 1.045, y su nombre no aparece en el texto de ninguna; solo figura en el acta 085, adjunta en PDF [37][7]. Falta precisar por qué no se revisaron las otras 204 (si no se pudieron abrir o no tenían texto); además, el [contexto mediático](../comunicaciones/contexto-mediatico-y-agenda-ciudadana.md) advierte que los conteos del portal no cuadran entre sí.
 
 ## Cobertura de prensa y posiciones públicas
 
@@ -93,11 +93,11 @@ Las cuatro piezas halladas (2024-2026) son de El Informador (Santa Marta), crít
 | Fecha | Qué dice de Ledesma | Estado procesal conocido |
 |---|---|---|
 | 3-may-2024 [11] | Votó por la personera; «siete» concejales de la mayoría «habrían incurrido en prevaricato… de llegar a comprobarse» las denuncias contra ella | Denuncias contra la personera (Fiscalía; Procuraduría Provincial de El Carmen de Bolívar); estado desconocido |
-| 8-oct-2024 [2] | Dice haber gestionado el proyecto fotovoltaico con el fallecido alcalde Fredy Ramos y niega cobrar «ni dos ni tres millones» por las plantas; la columna recoge además rumores anónimos sobre su peso en la contratación | Ninguno reportado; los rumores no tienen soporte y no se tratan como hechos |
+| 8-oct-2024 [2] | Dice haber gestionado el proyecto fotovoltaico con el fallecido alcalde Freddy Ramos y niega cobrar «ni dos ni tres millones» por las plantas; la columna recoge además rumores anónimos sobre su peso en la contratación | Ninguno reportado; los rumores no tienen soporte y no se tratan como hechos |
 | 19-sep-2025 [1] | Como presidente, no habría pagado honorarios ni seguridad social a los cuatro concejales de oposición; Juan José Quintana acudió a la Personería | Queja ante la Personería; estado desconocido; sin versión de Ledesma |
 | 11-ago-2026 [12] | Estaba en el bloque que «habría» aprobado Edesma en 2024; la Fiscalía investigaría la empresa | Sin comunicado de la Fiscalía ni votación del acuerdo |
 
-**Plantas fotovoltaicas.** La Alcaldía presentó el proyecto como recuperado en 2024 «gracias a la gestión del señor Alcalde… en conjunto con el Concejo»: más de $14.000 millones para energía solar en 490 puntos rurales [20]. En julio citó a la alcaldesa de Zona Bananera, Claret Olaya Jiménez, como «representante ejecutora» [21]. Ninguna publicación oficial nombra a Ledesma; la columna de 2024 sugiere que el gestor habría sido el representante a la Cámara Holmes Echeverría [2].
+**Plantas fotovoltaicas.** La Alcaldía presentó el proyecto como recuperado en 2024 «gracias a la gestión del señor Alcalde… en conjunto con el Concejo»: más de $14.000 millones para energía solar en 490 puntos rurales [20]. En julio citó a la alcaldesa de Zona Bananera, Clareth Olaya Jiménez, como «representante ejecutora» [21]. Ninguna publicación oficial nombra a Ledesma; la columna de 2024 sugiere que el gestor habría sido el representante a la Cámara Holmes Echeverría [2].
 
 **Edesma en SECOP.** La Empresa de Desarrollo Sostenible del Magdalena (EDESMA) abrió su registro de proveedores el 18-jul-2024 [22]. SECOP I le registra 13 contratos [24]:
 
@@ -115,25 +115,25 @@ El Informador habla de «alrededor de 20 contratos» por unos $10.000 millones [
 
 Hechos y normas para el abogado; aquí no se sacan conclusiones jurídicas.
 
-1. **Doble militancia.** Quien fue elegido por un partido y quiere aspirar por otro debe renunciar a la curul «al menos doce (12) meses antes del primer día de inscripciones» [26]. Las inscripciones abren el 30-jun-2027 [30][31], así que el plazo venció hacia el 30-jun-2026; el abogado Alfonso Portela dijo a El País que había que renunciar «el último de junio de este año» [32]. Fue elegido por la U [3] y no hay evidencia de renuncia. La norma también prohíbe apoyar candidatos de otros partidos, y su excepción para partidos que pierden la personería [26] no parece aplicable: la U superó el umbral del Senado en 2026 (1.565.786 votos frente a 591.815, preconteo) [33].
+1. **Doble militancia.** Quien fue elegido por un partido y quiere aspirar por otro debe renunciar a la curul «al menos doce (12) meses antes del primer día de inscripciones» [26]. Las inscripciones abren el 30-jun-2027 [30][31], así que la renuncia debía surtir efectos a más tardar el 29-jun-2026. Según el fallo Facatativá (Consejo de Estado, 22-jul-2021), debe presentarse y surtir efectos dentro del plazo, y la demora del Concejo en aceptarla no se imputa al renunciante (ver el [marco legal](../legal/marco-legal-y-calendario-2027.md)). El abogado Alfonso Portela dijo a El País que había que renunciar «el último de junio de este año» [32]. Fue elegido por la U [3]. Según el equipo (3-dic-2026), ya no es concejal, pero no hay fuente pública sobre la fecha en que surtió efectos su renuncia ni sobre su aceptación; esas fechas deciden si aplica el escenario A (otro aval posible) o el B (el aval de la U como ruta segura). La norma también prohíbe apoyar candidatos de otros partidos, y su excepción para partidos que pierden la personería [26] no parece aplicable: la U superó el umbral del Senado en 2026 (1.565.786 votos frente a 591.815, preconteo) [33]. La regla de apoyos rige toda la campaña de 2027, en la que el 31-oct-2027 se eligen a la vez gobernador, Asamblea, alcalde y Concejo. Por apoyar en público a candidatos de otros partidos se anularon las elecciones del gobernador Rafael Martínez (Consejo de Estado, 8-may-2025) y del alcalde de Sitionuevo Alfredo Navarro (Sección Quinta, 7-nov-2024; en firme en ene-2026); ver [alternativas de partido](../electoral/alternativas-de-partido.md).
 2. **Inhabilidades desde el 31-oct-2026.** No puede ser alcalde quien en los 12 meses previos haya sido empleado público, ejercido autoridad en el municipio u ordenado gasto (num. 2); quien en el año previo haya gestionado negocios o contratos públicos que se ejecuten allí (num. 3); quien tenga ciertos vínculos con funcionarios con autoridad local (num. 4), o haya sido contralor o personero (num. 5) [28]. Portela fija el 31-oct-2026 como fecha tope [32]. SECOP no registra contratos a su nombre [25]. El num. 4 se revisa internamente; aquí no hay datos familiares.
-3. **Mesa directiva 2027.** Como la mesa es anual y solo se prohíbe repetir en periodos consecutivos [27], podría volver a ella en 2027, ya dentro de la ventana. En 2022 la mesa del año siguiente se eligió el 28 de noviembre [7]; la de 2027 podría elegirse por estas fechas.
+3. **Fecha de la renuncia y ventana de inhabilidades.** Si la renuncia surtió efectos después del 31-oct-2026, revisar con el abogado qué hizo en ese lapso (mesa directiva, ordenación de gasto, nombramientos). El [marco legal](../legal/marco-legal-y-calendario-2027.md) recoge jurisprudencia (caso Buenavista) y conceptos de Función Pública según los cuales el concejal no es empleado público y presidir el concejo no inhabilita por la causal del num. 2 [28].
 4. **Sin coincidencia de periodos.** Según Portela, el periodo de los concejales termina el 31-dic-2027 y el de los alcaldes nuevos empieza el 1-ene-2028 [32].
 5. **Curul del segundo.** Quien quede segundo en la Alcaldía puede ocupar una curul en el Concejo si la acepta por escrito [29].
 6. **Controversias:** ningún proceso conocido en su contra (ver la tabla de prensa) [11][12][1][13].
 7. **Antecedentes.** No se consultaron (Procuraduría, Contraloría, Policía) porque exigen número de documento.
 
-> **Análisis.** Si sigue en la curul, la ruta que no choca con la regla de renuncia previa es el aval de la U; otro partido, una coalición o firmas exigen concepto jurídico escrito antes de cualquier anuncio. Lo más urgente es la mesa 2027: si presidirla, ordenar gasto o nombrar personal dentro de la ventana podría leerse como «autoridad administrativa» (num. 2). Sin ese concepto, lo prudente es no aceptar cargos en la mesa.
+> **Análisis.** Todo depende de la fecha en que surtió efectos la renuncia. En el escenario A (a más tardar el 29-jun-2026) puede buscar otro aval, tras renunciar por escrito a la U. En el B, la ruta que no choca con la regla de renuncia previa es el aval de la U, y una coalición con la U o las firmas exigen un concepto jurídico escrito antes de cualquier anuncio. Lo más urgente es documentar esa fecha: carta con radicado, acto de aceptación, posesión del reemplazo y certificación de la secretaría del Concejo.
 
 ## Lo que no encontramos y por verificar
 
 - **Escrutinios:** faltan los E-26 de 2019 y 2023.
 - **Hoja de vida:** sin datos públicos de formación ni profesión; el SIGEP no respondió. No se consultó Cuentas Claras (2019 y 2023).
-- **Situación desde el 30-jun-2026:** nada confirma que siga en la curul ni que haya renunciado. No hay anuncio de precandidatura; la columna de 2025 dice que la mayoría respalda al alcalde «por orden de futuro candidato a la Alcaldía», sin decir quién es [1].
+- **Fecha de la renuncia:** según el equipo (3-dic-2026), ya no es concejal, pero no se halló fuente pública sobre la fecha de la renuncia, la de sus efectos, su aceptación ni quién ocupa la curul. Pista por confirmar: el siguiente no elegido de la lista de la U en 2023 fue Arnaldo Martínez Villamizar (302 votos) [3], a quien El Informador nombra en la mayoría [12]. No hay anuncio de precandidatura; la columna de 2025 dice que la mayoría respalda al alcalde «por orden de futuro candidato a la Alcaldía», sin decir quién es [1].
 - **Mesas directivas:** la presidencia de 2025 solo la reporta la prensa; no se hallaron las actas de 2021 y 2025 ni datos de 2027.
 - **Edesma:** no se hallaron el acuerdo de creación, su votación nominal ni un comunicado de la Fiscalía.
 - **Reemplazo de Roncallo:** se desconoce quién ocupó su curul desde mayo de 2024 [9]. Un fragmento de buscador menciona un asunto del CNE sobre este Concejo del 8-oct-2024 (radicado CNE-E-DG-2024-008764), sin acceso al contenido.
-- **Inconsistencias de El Informador:** habla de «siete» concejales y nombra a seis [11]; en 2026 incluye en la mayoría de 2024 a Amauri Badillo (AICO) y Arnaldo Martínez (U), ausentes de la lista del PDM [12][8] (¿reemplazos o errores?); sitúa a Fuerza Ciudadana dentro y fuera de la mayoría [2][12], y escribe «Ángela Vuelvas» [1].
+- **Inconsistencias de El Informador:** habla de «siete» concejales y nombra a seis [11]; en 2026 incluye en la mayoría de 2024 a «Amauri» Badillo (AICO; Amauris Badillo en el preconteo de 2023 [3]) y Arnaldo Martínez (U), ausentes de la lista del PDM [12][8] (¿reemplazos o errores?); sitúa a Fuerza Ciudadana dentro y fuera de la mayoría [2][12], y escribe «Ángela Vuelvas» [1].
 - **Demanda de 2020:** fallo desconocido. El 10-sep-2020 Roncallo firmó el Acuerdo 003 como presidente, lo que sugiere que la suspensión no siguió; no está confirmado [13][36].
 - **Facebook:** los perfiles «Encho De Jesus Ledesma Marenco» y «Encho De Jesus» aparecen en buscadores, pero no abren sin iniciar sesión; no se sabe quién los administra [34][35].
 - **Portal de Plato:** no se localizó la nota con su declaración sobre las plantas [2].
@@ -144,9 +144,9 @@ Hechos y normas para el abogado; aquí no se sacan conclusiones jurídicas.
 
 ### Para el candidato
 
-1. ¿Confirma «Encho» como apodo? ¿Cómo quiere aparecer en el tarjetón (la grafía oficial es «Edinson»)?
-2. ¿Sigue en la curul? ¿Renunció antes del 30-jun-2026? ¿Por qué partido o coalición se inscribirá? ¿Tiene el aval de la U?
-3. ¿Presidió el Concejo en 2025? ¿Aspira a la mesa de 2027? ¿Ha ordenado gasto o nombrado personal del Concejo desde el 31-oct-2026?
+1. ¿Cómo quiere aparecer en el tarjetón: con el apodo «Encho» y la grafía oficial «Edinson»?
+2. ¿En qué fecha radicó la renuncia a la curul, desde cuándo pidió que surtiera efectos y cuándo y con qué acto la aceptó el Concejo? ¿Surtió efectos a más tardar el 29-jun-2026? ¿Por qué partido o coalición se inscribirá? ¿Tiene el aval de la U?
+3. ¿Presidió el Concejo en 2025? Si dejó la curul después del 31-oct-2026, ¿ocupó cargo en la mesa directiva, ordenó gasto o nombró personal del Concejo en ese lapso?
 4. ¿Ha sido notificado de alguna actuación (Fiscalía, Procuraduría, Personería, Contraloría) por la personera, Edesma o los honorarios? ¿Cuál es su versión documentada?
 5. ¿Ha tenido en los últimos 12 meses contratos, convenios o gestiones ante entidades públicas, o sociedades que contraten en Tenerife?
 6. ¿Apoyó públicamente en 2026 a candidatos al Congreso de otro partido?
@@ -160,8 +160,8 @@ Hechos y normas para el abogado; aquí no se sacan conclusiones jurídicas.
 
 ### Para el equipo
 
-1. Pedir los E-26, las actas de mesa directiva 2024-2027, el acuerdo de Edesma con su votación y el acto que llenó la vacante de Roncallo.
-2. Encargar un concepto jurídico escrito sobre doble militancia (U, coalición o firmas) y sobre la mesa de 2027.
+1. Pedir los E-26, las actas de mesa directiva de 2024 a 2026, la carta de renuncia con radicado, el acto de aceptación y el acta de posesión de su reemplazo, el acuerdo de Edesma con su votación y el acto que llenó la vacante de Roncallo.
+2. Encargar un concepto jurídico escrito sobre doble militancia según el escenario A o B (U, otro partido, coalición o firmas).
 3. Pedir al candidato que tramite él mismo sus certificados de antecedentes.
 4. Preparar respuestas documentadas a las cuatro polémicas.
 5. Asegurar usuarios en redes y consultar el registro de «Enchóyate» como marca.

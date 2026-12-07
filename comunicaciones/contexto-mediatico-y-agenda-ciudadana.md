@@ -8,8 +8,8 @@ Documento elaborado con fuentes públicas (sitio y documentos de la Alcaldía de
 
 1. **Poca prensa propia; el relato lo marca la Alcaldía.** No se halló ningún medio con sede en Tenerife. La prensa regional lo cubre por emergencias (El Heraldo), por la política del Concejo en tono crítico (El Informador), por reclamos rurales (Radio Hoy) y por el calendario electoral (Opinión Caribe) [1][2][3][4]. El canal oficial central parece ser Facebook: la web replica sus publicaciones [5][6].
 2. **La agenda: vías, agua, riesgo y salud.** La vía Plato–Tenerife sigue inconclusa [7]. El Niño obligó a racionar el agua en 2024 [8], en agosto de 2026 se declaró calamidad pública [9] y el dengue llegó a 309 notificaciones al 8-nov-2026 (SIVIGILA, según El Callejero) [10].
-3. **El gobierno habla de «progreso».** Es la palabra eje de la Alcaldía de Jorge Mercado Botero [11][12]. Las voces críticas son pocas: El Informador, casi siempre con una sola firma, y un portal de tono militante firmado con seudónimo [2][13].
-4. **Candidato con poca exposición y varios flancos.** Solo El Informador une «Encho» con Edinson Ledesma, en dos piezas de 2024 y 2025, y lo menciona en controversias sin estado procesal conocido [14][2][15]. «Enchóyate» no aparece en ninguna fuente pública revisada [6].
+3. **El gobierno habla de «progreso».** Es la palabra eje de la Alcaldía de Jorge Mercado Botero [11][12]. Las voces críticas son pocas: El Informador, casi siempre con una sola firma, y un portal firmado con seudónimo [2][13].
+4. **Candidato con poca exposición y varios flancos.** El equipo de campaña confirmó el 3-dic-2026 que «Encho» es Edinson de Jesús Ledesma Marenco. En prensa, solo El Informador lo llama así (8-oct-2024 y 19-sep-2025) y lo menciona en controversias sin estado procesal conocido [14][2][15]. «Enchóyate» no aparece en ninguna fuente pública revisada [6].
 5. **Lo rural se alcanza con radio, perifoneo, WhatsApp y presencia,** según los propios planes de la Alcaldía, que no nombran ninguna emisora [11][16]. Fechas clave de 2027: San Sebastián (20-ene), Semana Santa (21–28 mar, cálculo propio), Canción Inédita (julio, en plena inscripción de candidaturas) y elecciones (31-oct) [17][18][4].
 
 ## Ecosistema de medios
@@ -17,17 +17,17 @@ Documento elaborado con fuentes públicas (sitio y documentos de la Alcaldía de
 | Medio | Qué cubre de Tenerife | Observaciones | Fuente |
 |---|---|---|---|
 | El Heraldo (diario regional) | Erosión de la iglesia (2021), ola invernal (2022), homicidios y extorsión rurales (2023–2024), cesión de 50 ha a campesinos (2023), vendaval (ago-2026) | Emergencias y sucesos; su etiqueta mezcla notas de Tenerife (España) | [1] |
-| El Informador (diario, Santa Marta) | Concejo, personera, honorarios de la oposición, hospital y Edesma (2024–2026), sobre todo en la columna «Termómetro Político». También notas culturales con material de la Alcaldía (Pajarito, oct-2026) | Crítico con la mayoría y el alcalde; casi todo de Rubén Peña Noriega, con lenguaje cargado | [19][2][15][20] |
-| Radio Hoy (portal regional) | 8 notas (dic-2022 a jul-2024): arreglos comunitarios de una vía y un puente, protesta contra Parex, corredor Plato–Tenerife y condena en primera instancia del exalcalde Pierino Moscote (jun-2024) | Reclamos rurales; nada nuevo desde jul-2024 | [3][21] |
+| El Informador (diario, Santa Marta) | Concejo, personera, honorarios de la oposición, hospital y Edesma (2024–2026), sobre todo en la columna «Termómetro Político». También notas culturales con material de la Alcaldía (Pajarito, oct-2026) | Crítico con la mayoría y el alcalde; casi todo de Rubén Peña Noriega, a menudo en condicional y con calificativos como «exgobernador ilegítimo» (para Rafael Martínez) | [19][2][15][20] |
+| Radio Hoy (portal regional) | 8 notas (dic-2022 a jul-2024): arreglos comunitarios de una vía y un puente, protesta contra Parex, corredor Plato–Tenerife y la condena en primera instancia del exalcalde Pierino Moscote (jun-2024); no consta que esté en firme y, mientras no lo esté, rige la presunción de inocencia | Reclamos rurales; nada nuevo desde jul-2024 | [3][21] |
 | Opinión Caribe (portal regional) | Candidatos de 2023 y calendario electoral de 2027 | Informativo | [22][4] |
 | Radio Nacional (radio pública) | Semana Santa declarada patrimonio del Magdalena (abr-2026), en nota de su Emisora de Paz de Fundación | Su etiqueta «Tenerife» dio error | [23] |
 | El Callejero (portal regional) | Dengue con datos del SIVIGILA (nov-2026) | Útil para datos | [10] |
 | El Tiempo (diario nacional) | 558 resultados para «Tenerife Magdalena», mezclados con Tenerife (España) | Solo se leyeron resúmenes | [24] |
-| Corrupción al Día (portal) | Finanzas municipales (mar-2026) | Autor con seudónimo y tono militante; da 26.000 habitantes, frente a los 14.447 del DANE | [13][25] |
+| Corrupción al Día (portal) | Finanzas municipales (mar-2026) | Autor con seudónimo; titula sobre «dos años de gestión regularísima» del alcalde; da 26.000 habitantes, frente a los 14.447 del DANE | [13][25] |
 | Telecaribe (TV regional) | Transmitió la Semana Santa de 2023 «después de por lo menos 20 años», según la Alcaldía | Único dato | [26] |
 
 - **Sin identificar o sin acceso:** no se halló ninguna emisora con nombre. El Informador cita un «portal de noticias de Plato» donde declaró «Encho», que no se localizó [14]. No se pudo consultar Seguimiento.co (error 403) ni Hoy Diario del Magdalena (404).
-- **Ruido en el monitoreo:** El Tiempo informó (27 y 30-nov-2026) que el exgobernador Carlos Caicedo fue localizado en un hotel de Tenerife (Canarias) y está recluido en una prisión de esa isla; el proceso sigue en curso, sin condena reportada [24]. Hay que filtrar esa noticia y las de Tenerife (España).
+- **Ruido en el monitoreo:** según Noticias RCN y Opinión Caribe, que citan a la Fiscalía, el exgobernador Carlos Caicedo, líder de Fuerza Ciudadana, fue detenido el 27-nov-2026 en Lanzarote (Canarias) en cumplimiento de una orden de captura por presuntos delitos sexuales, y el 30-nov la justicia española ordenó su prisión provisional [84][85][86]. El Tiempo (27 y 30-nov-2026, según los resúmenes de su buscador) lo situó en Tenerife (Canarias) [24]; la diferencia está por aclarar (ver `electoral/mapa-politico-magdalena.md`). Él rechaza los señalamientos; en ese proceso no hay condena y se presume su inocencia. Aparte, según Opinión Caribe, el 2-dic-2026 se confirmó en segunda instancia su condena por el caso de los puestos de salud [87]; no consta que esté en firme. Hay que filtrar estas noticias y las de Tenerife (España).
 
 ### Canales oficiales
 
@@ -40,18 +40,18 @@ Documento elaborado con fuentes públicas (sitio y documentos de la Alcaldía de
 
 No hay X ni YouTube registrados [5], ni métricas públicas de ninguna cuenta.
 
-**Qué publica la Alcaldía.** De 2024 a abril de 2026 el tema más frecuente es cultura, fiestas y religión (~64 de 210 artículos), por delante de obras y educación (~34 cada uno); es una clasificación propia, que solo vale como orden de magnitud [6]. De mayo a noviembre de 2026 destacaron el dengue, las vías, el vendaval, el orden público electoral, el agro, la salud mental, las víctimas y las fiestas [6].
+**Qué publica la Alcaldía.** De 2024 a abril de 2026 el tema más frecuente es cultura, fiestas y religión (~64 de 210 artículos clasificados), por delante de obras y educación (~34 cada uno); es una clasificación propia, que solo vale como orden de magnitud y cuya base no cuadra con los conteos de entradas del sitio (ver «Por verificar») [6]. De mayo a noviembre de 2026 destacaron el dengue, las vías, el vendaval, el orden público electoral, el agro, la salud mental, las víctimas y las fiestas [6].
 
 ### El candidato en la prensa
 
-Edinson de Jesús Ledesma Marenco fue elegido concejal en 2023 por la U, el partido del alcalde [29], con 400 votos (4,52 %, preconteo) [30]. Según El Informador, presidió el Concejo en 2025 [2]. En 2023, Mercado ganó la Alcaldía por 256 votos: 4.714 frente a 4.458 de Alexander Roncallo, del Partido Liberal (cálculo con el preconteo) [29].
+Edinson de Jesús Ledesma Marenco fue elegido concejal en 2023 por la U, el partido del alcalde [29], con 400 votos (4,52 %, preconteo) [30]. Según El Informador, presidió el Concejo en 2025 [2]. El equipo de campaña informó el 3-dic-2026 que hoy ya no es concejal; están por confirmar la fecha de su renuncia y la de su aceptación. En 2023, Mercado ganó la Alcaldía por 256 votos: 4.714 frente a 4.458 de Alexander Roncallo, del Partido Liberal (cálculo con el preconteo) [29].
 
 | Fecha | Qué dice El Informador | Estado conocido | Fuente |
 |---|---|---|---|
 | 3-may-2024 | Votó con la mayoría la elección de la personera, «cuyas credenciales están en la mira de la justicia»; el riesgo es condicional («de llegar a comprobarse») | Sin desenlace reportado | [31] |
 | 8-oct-2024 (columna sin firma) | «Édison ‘Encho’ Ledesma Marenco, del partido de la U», el único concejal al que el alcalde «tiene pechichón». Recoge rumores anónimos sobre su influencia en la contratación; él negó cobrar por las plantas fotovoltaicas | Rumores sin soporte | [14] |
 | 19-sep-2025 | «Conocido popularmente en su municipio como ‘Encho’». Como presidente, no habría pagado honorarios ni seguridad social a los cuatro concejales de oposición; uno de ellos lo llevó a la Personería | Sin versión del aludido ni estado procesal | [2] |
-| 11-ago-2026 | La Fiscalía investigaría a Edesma (Empresa de Desarrollo del Magdalena), empresa municipal de economía mixta. En su aprobación por el Concejo (2024) «habrían participado» los concejales del bloque mayoritario, entre ellos Ledesma | Sin comunicado de la Fiscalía | [15] |
+| 11-ago-2026 | La Fiscalía investigaría a Edesma (Empresa de Desarrollo Sostenible del Magdalena), que el diario presenta como «otra similar» a dos «entidades de economía mixta»; en sus propios documentos, la empresa se describe como industrial y comercial del Estado del orden municipal (ver diagnóstico de finanzas). En su aprobación por el Concejo (2024) «habrían participado» los concejales del bloque mayoritario, entre ellos Ledesma | Sin comunicado de la Fiscalía | [15] |
 
 «Encho» no aparece en el sitio de la Alcaldía ni en la demás prensa revisada [6]. El detalle de cada caso está en el perfil del candidato.
 
@@ -75,13 +75,13 @@ No hay encuestas de percepción ni cifras de desempleo municipal. La agenda sale
 | Seguridad | Según El Heraldo, captura de tres presuntos extorsionistas de un finquero de El Juncal (ene-2024) y asesinato de dos hombres en zona rural (2023). Reunión del alcalde con la gobernadora y resolución sobre motos (nov-2026) | [49][1][50][51] |
 | Hidrocarburos | Según Radio Hoy, más de 100 familias protestaron contra Parex por empleo local e indemnización por problemas de salud (may-2024). La Alcaldía pidió ser el «mayor socio» del proyecto VIM-1 (jun-2024) y recibió con Parex un galpón para ASOAVITEN (ago-2026) | [52][53][54] |
 | Pesca y agro | Protesta de pescadores de Real del Obispo y El Juncal en la ciénaga del Morro (ene-2024); veda del bagre rayado del 15-sep al 15-oct (2026); apoyo técnico a 117 productores con la ADR (2026) | [55][56][57] |
-| Finanzas | La Alcaldía dice tener el primer puesto fiscal del departamento (jul-2025); según Corrupción al Día, la deuda subió 31 % tras un crédito de $2.000 millones (mar-2026). Ninguna versión se cotejó con el DNP ni con el CHIP. Para 2027 queda en sexta categoría; en 2025 el funcionamiento absorbió el 77,81 % de los ingresos de libre destinación | [58][13][25] |
+| Finanzas | La Alcaldía dice tener el primer puesto fiscal del departamento (jul-2025): es un reparto del SGP por eficiencia fiscal; en el IDF del DNP de 2025, Tenerife quedó 29 de 30 en el Magdalena, con 33,03 puntos (ver diagnóstico de finanzas). Según Corrupción al Día, la deuda subió 31 % tras un crédito de $2.000 millones (mar-2026); esa cifra no se cotejó con el CHIP. Para 2027 queda en sexta categoría; en 2025 el funcionamiento absorbió el 77,81 % de los ingresos de libre destinación | [58][13][25] |
 | Víctimas | Jornadas masivas de atención (nov-2026) y feria con la Mesa de Víctimas en Real del Obispo (jul-2026) | [59][60] |
 
 ## Identidad y narrativa local
 
-- **Fundación:** 20-ene-1536, día de San Sebastián, el patrono. La Alcaldía celebró el «Cumpleaños #487» en 2023, así que en 2027 se cumplen 491 años [17]. Radio Nacional también da 1536 [23].
-- **Historia:** la página oficial recuerda el nombre colonial, «Villa de San Sebastián de Tenerife», y afirma que allí «Simón Bolívar ganó su primera batalla y lanzó su primera proclama de Libertad en suelo patrio» [61]. Según la biografía de Hermógenes Maza en Wikipedia, la batalla de Tenerife fue el 25-jun-1820 [62]; la Alcaldía no la conmemoró en 2023–2026 [6].
+- **Fundación:** según la Alcaldía, 20-ene-1536, día de San Sebastián, el patrono (el diagnóstico territorial registra también 1540 y 1543). La Alcaldía celebró el «Cumpleaños #487» en 2023, así que, con su cuenta, en 2027 se cumplen 491 años [17]. Radio Nacional también da 1536 [23].
+- **Historia:** la página oficial recuerda el nombre colonial, «Villa de San Sebastián de Tenerife», y afirma que allí «Simón Bolívar ganó su primera batalla y lanzó su primera proclama de Libertad en suelo patrio» [61]. El combate fluvial de Tenerife fue el 25-jun-1820 según la biografía de Hermógenes Maza en Wikipedia [62] y según Vicente Lecuna, citado por la Revista de las Fuerzas Armadas (1961; ver diagnóstico territorial); la reseña de la ESE Hospital Local de Tenerife da el 27 de julio. La Alcaldía no lo conmemoró en 2023–2026 [6].
 - **Títulos:** «Suelo sagrado de la patria», «Puerta de la libertad Americana», «Cuna del derecho de asilo en América» y «Tenerife la de los eternos amores», este por Bolívar y Anne Lenoit [61].
 - **Patrimonio:** el templo de San Sebastián es Monumento Nacional (Bien de Interés Cultural) por el Decreto 1912 de 1995 [11][39]. El PDM suma el Museo Micael Cotes, la Casa del Perdón, la artesanía en totumo y las ciénagas de Tapegua, el Morro, Zura y San Juan [11].
 - **Semana Santa:** el PDM la llama el «principal legado cultural e intangible» [11]. Según Radio Nacional, es patrimonio inmaterial del Magdalena por el Decreto 241 del 27-mar-2026 [23]. Esa semana se hace el Festival del Dulce, que en 2026 tuvo su III edición [63].
@@ -101,10 +101,10 @@ Fechas litúrgicas y días de la semana: cálculo propio. Las fiestas sin progra
 | Fecha en 2027 | Evento | Base | Fuente |
 |---|---|---|---|
 | Hasta el mar 31-ago | Inscripción de cédulas, abierta desde el 31-oct-2026 | Res. 12338 de 2026, según Opinión Caribe | [4] |
-| 19–23 ene; mié 20, 491 años | Fiestas de San Sebastián o Mamonúa: alborada, procesión, corralejas y conciertos | PDM; en 2023 las corralejas fueron del 26 al 30-ene | [11][17][64] |
+| 19–23 ene; mié 20, 491 años | Fiestas de San Sebastián o Mamonúa: alborada, procesión, corralejas y conciertos | PDM; los 491 años, con la cuenta de la Alcaldía; en 2023 las corralejas fueron del 26 al 30-ene | [11][17][64] |
 | Semanas previas al mié 10-feb (carnaval del 6 al 9) | Cipote Carnaval | En 2025 duró del 12-feb al 5-mar y cerró el Miércoles de Ceniza | [76][65] |
 | Dom 21 a dom 28-mar | Semana Santa y Festival del Dulce | Patrimonio departamental desde 2026 | [23][63] |
-| Vie 25-jun | 207 años de la batalla de 1820 | Solo Wikipedia | [62] |
+| Vie 25-jun | 207 años del combate fluvial de 1820 | Lecuna (Revista de las Fuerzas Armadas, 1961) y Wikipedia; la ESE da el 27-jul | [62]; diagnóstico territorial |
 | Mié 30-jun a sáb 31-jul | Inscripción de candidaturas | Res. 12338 | [4] |
 | Vie 16-jul y días cercanos | Virgen del Carmen y Festival de la Canción Inédita | 2024: 20–21 jul; 2025: 16–20 jul; sin noticia del festival en 2026 | [77][18][78] |
 | 15-sep a 15-oct | Veda del bagre rayado | Fechas de 2026 | [56] |
@@ -129,13 +129,13 @@ Fechas litúrgicas y días de la semana: cálculo propio. Las fiestas sin progra
 
 | Localidad | Dato reportado | Último periodo |
 |---|---|---|
-| Cabecera | 4G de cuatro operadores (Tigo, Movistar, Claro y WOM) | 2023-T3 |
-| El Juncal, San Luis y Santa Inés | 4G solo de Tigo | 2023-T3 |
-| Real del Obispo | Solo Claro, sin tecnología marcada | 2021-T1 |
-| El Consuelo | Solo Claro, sin tecnología marcada | 2020-T1 |
-| San Antonio | No figura en el registro | — |
+| Cabecera | 4G de cuatro operadores | 2026-T2 |
+| Real del Obispo, San Luis y Santa Inés | 4G de tres operadores | 2026-T2 |
+| El Juncal | 4G de dos operadores | 2026-T2 |
+| El Consuelo | Sin dato reciente | — |
+| San Antonio | Sin dato reciente | — |
 
-Fuente: [81]. Que una localidad no figure no prueba que no tenga señal. Internet fijo: 382 accesos en 2023-T3, 349 de ellos en estrato 1, con una serie a la baja desde 410 en 2022-T4 [82]. Hay lanchas diarias a Calamar (6:00 a. m.) y, en invierno, a El Juncal se llega mejor por la ciénaga del Morro [11].
+Fuente: [81]. Que una localidad no figure no prueba que no tenga señal. Internet fijo: 400 accesos en 2026-T2 (526 en 2025-T4; entre 363 y 526 en los últimos ocho trimestres) [82]. Hay lanchas diarias a Calamar (6:00 a. m.) y, en invierno, a El Juncal se llega mejor por la ciénaga del Morro [11].
 
 ## Implicaciones para la estrategia (Análisis)
 
@@ -146,26 +146,29 @@ Fuente: [81]. Que una localidad no figure no prueba que no tenga señal. Interne
 3. **El riesgo reputacional está en un solo medio.** Las controversias salen de El Informador, en condicional y sin estado procesal. Conviene preparar un expediente con actas y votaciones (personera, Edesma, honorarios, plantas fotovoltaicas), responder con documentos si el tema escala y no amplificarlo antes.
 4. **La agenda tiene respaldo documental.** Vías, agua, inundaciones, dengue, alumbrado, seguridad rural, empleo, pesca y agro combinan demanda comunitaria y hechos recientes. Las dos vías grandes dependen del INVIAS: se puede prometer gestión y vigilancia, no ejecución directa. Las cifras sensibles deben salir de la fuente más independiente y llevar fecha.
 5. **El calendario ordena la campaña.** Antes de la inscripción caen San Sebastián (491 años), el carnaval, la Semana Santa y el 25 de junio, una fecha sin conmemoración oficial reciente que exige rigor histórico. La Canción Inédita cae en plena inscripción y el Pajarito, después de la elección. La contratación por calamidad, vigente hasta cerca de febrero de 2027, es tema de control ciudadano. Los límites para participar en actos oficiales y religiosos deben revisarse con el documento legal.
-6. **En lo rural mandan la radio, el perifoneo, WhatsApp y la presencia.** Primero hay que averiguar en terreno qué emisoras se oyen, incluida la Emisora de Paz. Donde hay un solo operador de 4G, el contenido de WhatsApp debe ser liviano (audio e imagen). Donde no hay señal tocan visitas, impresos y perifoneo, mejor en temporada seca (ver el diagnóstico territorial).
+6. **En lo rural mandan la radio, el perifoneo, WhatsApp y la presencia.** Primero hay que averiguar en terreno qué emisoras se oyen, incluida la Emisora de Paz. Donde hay pocos operadores o señal débil, el contenido de WhatsApp debe ser liviano (audio e imagen). Donde no hay señal tocan visitas, impresos y perifoneo, mejor en temporada seca (ver el diagnóstico territorial).
 7. **Medir y monitorear.** Preguntar en cada evento «¿cómo se enteró?», como propone el Plan de Participación. Seguir cada semana el «Termómetro Político» y el Facebook de la Alcaldía y del Concejo, filtrando las noticias de Tenerife (España) y del caso Caicedo.
 
 ## Por verificar
 
-- **Apodo:** solo consta en El Informador, en dos piezas de 2024 y 2025; la verificación previa solo conocía la de 2025 [14][2].
+- **Apodo:** confirmado por el equipo de campaña (3-dic-2026); en prensa solo consta en El Informador, en dos piezas de 2024 y 2025 [14][2].
 - **«Enchóyate»:** falta revisarlo en redes, buscadores, registro de marcas y dominios.
-- **Facebook:** el perfil «Encho De Jesus» existe, pero sus datos públicos no lo vinculan con Tenerife ni con el Concejo. Tampoco se verificó si Ledesma sigue en el Concejo en 2026 ni su filiación actual.
+- **Facebook:** el perfil «Encho De Jesus» existe, pero sus datos públicos no lo vinculan con Tenerife ni con el Concejo.
+- **Curul y partido:** según el equipo de campaña (3-dic-2026), Ledesma ya no es concejal. Están por confirmar la fecha de su renuncia, la de su aceptación y su filiación actual (ver `candidato/preguntas-pendientes.md`, 1.1 y 1.3).
 - **Emisoras:** ninguna identificada; el Plan de Participación habla de «la emisora local» y de una «emisora comunitaria» sin nombrarlas [16]. No se sabe si la Emisora de Paz de Fundación se oye en Tenerife. Tampoco hay métricas de redes ni datos de grupos de WhatsApp.
 - **Controversias:** la elección de la personera, la denuncia por honorarios y la investigación sobre Edesma no tienen confirmación oficial ni estado procesal. El Informador habla de «siete» concejales y nombra a seis [31]; pone en la mayoría de Edesma a Amauri Badillo y Arnaldo Martínez, que no figuran en el Concejo del PDM [15][11], y escribe «Vuelvas» por «Buelvas» [2][11].
-- **Fuente interesada:** solo constan en la Alcaldía el desempeño fiscal (falta el ranking del DNP), el proyecto de ley (falta la Gaceta del Congreso), el hermanamiento (falta confirmación del Cabildo), las obras (falta SECOP) y los 158 casos de dengue (falta el INS). La deuda de Corrupción al Día no se cotejó con el CHIP.
+- **Fuente interesada:** solo constan en la Alcaldía el proyecto de ley (falta la Gaceta del Congreso), el hermanamiento (falta confirmación del Cabildo), las obras (falta SECOP) y los 158 casos de dengue (falta el INS). La deuda de Corrupción al Día no se cotejó con el CHIP.
 - **Contradicciones oficiales:**
   - El PDM da un 16 % de vías pavimentadas y, en otro pasaje, dice que falta intervenir «cerca del 40 %» [11].
   - El Decreto 076, fechado el 26-ago, cita vendavales que la Alcaldía sitúa el 29-ago [9][42].
   - El Decreto 090 usa un salario mínimo de 2025 errado, $1.300.000 en lugar de $1.423.500, aunque no cambia la categoría [25].
   - «Nuestro municipio», sin actualizar desde 2020, da 491 km² y 8 m de altitud; Wikipedia da 464,9 km² y 25 m [61][83].
-- **Historia:** en este corpus, la fecha del 25-jun-1820 solo la respalda Wikipedia [62]; el diagnóstico territorial cita a Vicente Lecuna (25 de junio) y a la ESE (27 de julio). La fundación es de 1536 para la Alcaldía, pero el diagnóstico registra también 1540 y 1543.
+- **Historia:** la fecha del combate tiene dos versiones: 25-jun-1820 (Lecuna, citado por la Revista de las Fuerzas Armadas, y Wikipedia [62]) y 27 de julio (ESE), según el diagnóstico territorial. La fundación es de 1536 para la Alcaldía, pero el diagnóstico registra también 1540 y 1543.
 - **Fiestas:** San Sebastián se celebra del 19 al 23-ene según el PDM [11], pero las corralejas de 2023 fueron del 26 al 30-ene [64]. No hay programación de 2024 a 2026 ni noticia de la Canción Inédita de 2026.
 - **Escrutinios:** Opinión Caribe los sitúa el 1 y el 2-nov [4]; el documento legal, que trabajó con la resolución escaneada, los empieza el 31-oct. Prevalece el documento legal.
 - **Errores en las pistas previas:** Ledesma fue candidato por la U, no por el Partido Liberal [30]. El tercer candidato de 2023 es Manuel Gregorio Sining De Ángel, de INDEPENDIENTES, con 216 votos; Opinión Caribe lo escribió «Sinign» y lo atribuyó al Partido ASI [29][22]. Las cifras de 2023 son de preconteo.
+- **Conteos del sitio de la Alcaldía:** no cuadran entre sí. Solo 2024 y 2025 suman 219 entradas (140 + 79), más que los 210 artículos clasificados de enero de 2024 a abril de 2026; si las 306 publicaciones desde 2024 tienen la misma base, en ese lapso habría unas 254 (cálculo propio). Los corpus de 472 (2023–2026) y 490 textos (2020–2026) tampoco cuadran con las 1.249 publicaciones de 2020 a 2026 que cita el perfil del candidato. Hay que recontar con un único corte y una sola base [6].
+- **Certificación del DANE [80]:** este documento la fechaba el 10-jul-2026 y el diagnóstico de finanzas la da como expedida el 31-jul-2026, con el mismo radicado y el mismo PDF. Hay que comprobar la fecha en el PDF y unificarla en los dos documentos.
 - **Alcance:** solo se revisó el reporte de emergencias de la UNGRD de 2024 [8].
 
 ## Preguntas para el equipo de campaña
@@ -265,7 +268,11 @@ Fuente: [81]. Que una localidad no figure no prueba que no tenga señal. Interne
 77. Alcaldía de Tenerife. «Abiertas las inscripciones para el XXX Festival de la Canción Inédita de Tenerife Magdalena» (9-jul-2024). <https://www.tenerife-magdalena.gov.co/api/v1/contents/abiertas-las-inscripciones-para-el-xxx-festival-de-la>
 78. Alcaldía de Tenerife. «Así se vivieron las celebraciones en honor a la Virgen del Carmen en Tenerife» (21-jul-2026). <https://www.tenerife-magdalena.gov.co/api/v1/contents/asi-se-vivieron-las-celebraciones-en-honor-a-la-virgen>
 79. Alcaldía de Tenerife. «El sábado 26, llegamos al Juncal» (29-jul-2025). <https://www.tenerife-magdalena.gov.co/api/v1/contents/el-sabado-26-llegamos-al-juncal>
-80. DANE. Certificación de la población proyectada a 30-jun-2025 para Tenerife (radicado 202610046941 del 10-jul-2026), publicada por la Alcaldía como anexo del Decreto 090 (PDF). <http://www.tenerife-magdalena.gov.co/sites/tenerifemagdalena/content/files/000348/17357_dane--202610046941.pdf>
-81. MinTIC. Cobertura móvil por tecnología, centro poblado y proveedor (datos.gov.co, código DANE 47798; último periodo 2023-T3), consultado el 3-dic-2026. <https://www.datos.gov.co/resource/9mey-c8s8.json?cod_municipio=47798&$limit=5000>
-82. MinTIC. Accesos a internet fijo por municipio (datos.gov.co, código DANE 47798; último periodo 2023-T3), consultado el 3-dic-2026. <https://www.datos.gov.co/resource/n48w-gutb.json?cod_municipio=47798&$limit=5000>
+80. DANE. Certificación de la población proyectada a 30-jun-2025 para Tenerife (radicado 202610046941; fecha por confirmar, ver «Por verificar»), publicada por la Alcaldía como anexo del Decreto 090 (PDF). <http://www.tenerife-magdalena.gov.co/sites/tenerifemagdalena/content/files/000348/17357_dane--202610046941.pdf>
+81. MinTIC. Cobertura móvil por tecnología y centro poblado, datos abiertos n7id-jqee (2026-T2; dato recogido en el diagnóstico de indicadores sociales). <https://www.datos.gov.co/resource/n7id-jqee.json?$where=codigo_dane_municipio='47798'&$order=anno%20DESC,trimestre%20DESC&$limit=300>
+82. MinTIC. Internet fijo, accesos por municipio, datos abiertos tvzi-ba2g (actualizado el 27-oct-2026; dato recogido en el diagnóstico de indicadores sociales). <https://www.datos.gov.co/resource/tvzi-ba2g.json?$where=codigo_dane_municipio='47798'&$order=anno%20DESC,trimestre%20DESC&$limit=8>
 83. Wikipedia. «Tenerife (Magdalena)», consultada el 3-dic-2026. <https://es.wikipedia.org/wiki/Tenerife_(Magdalena)>
+84. Noticias RCN. «Carlos Caicedo fue detenido en España por circular roja de Interpol solicitada por la Fiscalía» (27-nov-2026). <https://www.noticiasrcn.com/colombia/carlos-caicedo-fue-detenido-en-espana-por-circular-roja-de-interpol-solicitada-por-la-fiscalia-1086122>
+85. Opinión Caribe. «Carlos Caicedo fue detenido en España» (27-nov-2026). <https://www.opinioncaribe.com/2026/11/27/carlos-caicedo-fue-detenido-en-espana/>
+86. Opinión Caribe. «Justicia española ordena prisión provisional contra Carlos Caicedo tras su captura» (30-nov-2026). <https://www.opinioncaribe.com/2026/11/30/justicia-espanola-ordena-prision-provisional-contra-carlos-caicedo-tras-su-captura/>
+87. Opinión Caribe. «Tribunal confirma condena de 9 años y 9 meses contra Caicedo por el caso de los puestos de salud» (2-dic-2026). <https://www.opinioncaribe.com/2026/12/02/tribunal-confirma-condena-de-9-anos-y-9-meses-contra-caicedo-por-el-caso-de-los-puestos-de-salud/>

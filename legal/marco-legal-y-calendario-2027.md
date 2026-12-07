@@ -2,22 +2,23 @@
 
 Fecha de corte: 3 de diciembre de 2026
 
-Documento elaborado con fuentes públicas (normas compiladas por la Secretaría del Senado, Registraduría, CNE, Corte Constitucional, Consejo de Estado, Función Pública y DANE) y con verificación cruzada: cada dato se contrastó con la fuente original y, cuando fue posible, con una segunda fuente. Lo que no se pudo confirmar está en «Por verificar». Alcance: alcaldía de Tenerife (Magdalena), período 2028–2031. No se verificó la situación del aspirante (cargo actual, partido), así que las reglas que dependen de ella se presentan como condicionales.
+Documento elaborado con fuentes públicas (normas compiladas por la Secretaría del Senado, Registraduría, CNE, Corte Constitucional, Consejo de Estado, Función Pública y DANE) y con verificación cruzada: cada dato se contrastó con la fuente original y, cuando fue posible, con una segunda fuente. Lo que no se pudo confirmar está en «Por verificar». Alcance: alcaldía de Tenerife (Magdalena), período 2028–2031. El aspirante es Edinson de Jesús «Encho» Ledesma Marenco (identidad confirmada por el equipo de campaña el 3-dic-2026), elegido concejal por el Partido de la U en 2019 y 2023 ([perfil](../candidato/perfil-publico.md)). Según el equipo, hoy no es concejal. Está por confirmar la fecha en que surtió efectos su renuncia a la curul (y la de su aceptación), así que las reglas que dependen de ella se presentan por escenarios: A (efectos a más tardar el 29-jun-2026) y B (efectos posteriores).
 
 ## Resumen en 5 puntos
 
 1. **Fechas.** La elección es el domingo 31-oct-2027. Los candidatos se inscriben del 30-jun al 31-jul-2027, según la Resolución 12338 de 2026 de la Registraduría [1][3]. Las inhabilidades de 12 meses se cuentan desde el 31-oct-2026, así que ya corren [7].
-2. **Si el aspirante es concejal.** El concejal no es empleado público, y por eso haber ejercido la curul no lo inhabilita (Consejo de Estado). Función Pública concluye que no necesita renunciar para aspirar por su mismo partido [5][11][13]. Para aspirar por otro partido debía renunciar a la curul a más tardar el 29-jun-2026, y ese plazo venció [1][4][15].
-3. **Doble militancia por apoyo.** El aspirante no puede apoyar candidatos de otros partidos. En una coalición solo puede hacerlo si su partido no tiene candidatos propios y lo deja expresamente en libertad (SU-040 de 2026). Por esta causa se anuló la elección del alcalde de Sitionuevo (Magdalena) [4][16].
+2. **El aspirante fue concejal de la U.** Según el equipo (3-dic-2026), ya no lo es. Si su renuncia surtió efectos a más tardar el 29-jun-2026 (escenario A), puede aspirar por otro partido. Si fue después (escenario B), la ruta segura es el aval de la U, y la coalición con la U o las firmas exigen un concepto formal [1][4][15]. Haber ejercido la curul no lo inhabilita, porque el concejal no es empleado público (Consejo de Estado), y Función Pública concluye que no necesitaba renunciar para aspirar por su mismo partido [5][11][13].
+3. **Doble militancia por apoyo.** El aspirante no puede apoyar candidatos de otros partidos. En una coalición solo puede hacerlo si su partido no tiene candidatos propios y lo deja expresamente en libertad (SU-040 de 2026). Por esta causa se anularon las elecciones del gobernador del Magdalena Rafael Martínez (8-may-2025) y del alcalde de Sitionuevo (7-nov-2024) [4][16][38]. La regla rige toda la campaña de 2027: el 31-oct-2027 se eligen a la vez gobernador, Asamblea, alcalde y Concejo [1].
 4. **Dinero.** El CNE fija los topes cada enero, y los de 2027 aún no existen. En 2023, el tope para alcaldías con censo de hasta 25.000 electores fue de $144.319.596 [4][25]. Ningún aportante privado puede dar más del 10 % del tope, y el candidato solo recauda y gasta desde su inscripción [4]. Con el 4 % o más de los votos válidos hay reposición, que en 2026 fue de $3.342 por voto [4][26].
 5. **Propaganda, encuestas y garantías.** La propaganda en espacio público empieza el 31-jul-2027 y en medios el 5-ago-2027 [1]. Solo las firmas registradas ante el CNE pueden hacer encuestas para publicar, y los sondeos de intención de voto no pueden divulgarse [27]. Desde el 30-jun-2027 rigen las restricciones de la Ley de Garantías [29].
 
 ## Alertas
 
+- **Situación del aspirante.** Ya no es concejal, según el equipo (3-dic-2026), pero faltan la fecha de efectos de la renuncia y la de su aceptación. Esas fechas deciden si puede aspirar por otro partido (escenario A) o si la ruta segura es el aval de la U (escenario B) [15].
 - **Plazos vencidos.** Ya pasó la fecha para renunciar a la curul y aspirar por otro partido (29-jun-2026). También la de los directivos de partido que quieran aspirar por otro partido o por firmas (a más tardar el 31-jul-2026) [4][15].
 - **Ventanas en curso desde el 31-oct-2026.** Pueden inhabilitar al aspirante un cargo con autoridad en Tenerife, un contrato estatal que deba ejecutarse allí o una gestión ante entidades municipales [7].
 - **Sin resolver.** No se sabe si un concejal elegido por un partido incurre en doble militancia al inscribirse por una coalición que incluya a ese partido o por un grupo significativo de ciudadanos (GSC).
-- **Datos que faltan.** El censo electoral (base de las firmas), el número de concejales y los valores de 2027.
+- **Datos que faltan.** El censo electoral de 2027 (se publica el 31-jul-2027) y el corte para las firmas; como referencia, en las presidenciales de 2026 hubo 12.231 habilitados [40]. También el número oficial de concejales para 2028–2031 (serían 11 con la proyección del DANE, según la [historia electoral](../electoral/historia-electoral.md)) y los valores de 2027.
 - **Fuente del calendario.** Solo se leyó una copia escaneada que aloja un medio de comunicación; falta la copia oficial [1][2].
 
 ## Calendario 2027
@@ -74,7 +75,7 @@ El partido o grupo debe verificar estas condiciones antes de inscribir al candid
 
 ## Caso del concejal aspirante y doble militancia
 
-Esta sección aplica si el aspirante es concejal de Tenerife en el período 2024–2027. No se verificó que lo sea ni por qué partido fue elegido.
+El aspirante fue elegido concejal de Tenerife por el Partido de la U en 2019 (período 2020–2023) y en 2023 (período 2024–2027), según el preconteo, el acta de instalación de 2020 y el Plan de Desarrollo 2024–2027 ([perfil](../candidato/perfil-publico.md); [historia electoral](../electoral/historia-electoral.md)). Según el equipo (3-dic-2026), hoy no es concejal; están por confirmar la fecha en que surtió efectos su renuncia y la de su aceptación. Las reglas de esta sección sirven para fijar qué escenario aplica.
 
 **No necesita renunciar para aspirar por su mismo partido.**
 
@@ -82,23 +83,25 @@ Esta sección aplica si el aspirante es concejal de Tenerife en el período 2024
 - **Jurisprudencia.** En el caso Buenavista (13-may-2005), la Sección Quinta dijo que esa causal «no se aplica al alcalde que se haya desempeñado como concejal dentro de los doce meses anteriores a la fecha de su elección». El demandado había presidido el concejo [11]. Van en la misma línea el fallo Cereté (1995), según el cual las incompatibilidades del concejal no son inhabilidad ni sus honorarios un contrato [10], y uno de 2008 sobre un diputado, aplicable por analogía: el presidente del concejo no es «funcionario» con autoridad [12].
 - **Función Pública.** Sus conceptos de 5 y 7-jun-2023 (este último con radicado 20236000225031) concluyen que en elecciones ordinarias el concejal no necesita renunciar, aunque presida el concejo. No se hallaron conceptos contrarios, y estos conceptos no son obligatorios [13].
 - **Elección atípica.** Allí Función Pública sí exige renuncia aceptada antes de inscribirse, porque los períodos coinciden (art. 44 de la Ley 136) [7][14]. En 2027 no coinciden: el concejo termina el 31-dic-2027 y la alcaldía empieza el 1-ene-2028 [6]. Además, a la fecha de corte ya no cabe elección atípica en este período: si falta el alcalde a menos de 18 meses del final, el gobernador designa reemplazo del mismo partido o coalición [5].
-- **Mientras siga en la curul.** No puede contratar con el municipio, ser su apoderado ni integrar juntas o empresas de servicios públicos municipales. Si renuncia, la restricción sigue seis meses, o hasta el fin del período si falta menos (arts. 45 y 47 de la Ley 136) [7][8].
+- **Incompatibilidades del concejal.** No puede contratar con el municipio, ser su apoderado ni integrar juntas o empresas de servicios públicos municipales. Si renuncia, la restricción sigue seis meses, o hasta el fin del período si falta menos (arts. 45 y 47 de la Ley 136) [7][8]. Como el aspirante ya dejó la curul, según el equipo, estas restricciones lo cobijan durante esos seis meses; las fechas pendientes de su renuncia y de su aceptación dirán hasta cuándo.
 
 **Cambio de partido.** El elegido debe permanecer en su partido mientras tenga la investidura. Para aspirar por otro partido debe renunciar a la curul al menos 12 meses antes del primer día de inscripciones (30-jun-2027), es decir, a más tardar el 29-jun-2026 [1][4][5][15]. Si no lo hace, incurre en doble militancia, causal de revocatoria de la inscripción [4]. En el caso Facatativá (22-jul-2021), el Consejo de Estado exigió que la renuncia se presentara y surtiera efectos dentro del plazo. La demora del concejo en aceptarla no se imputa al renunciante [15]. La regla no aplica si el partido se disuelve o pierde la personería sin sanción [4].
 
 **Apoyo a otros candidatos.** Quien aspira no puede apoyar candidatos de otros partidos [4]. La SU-040 de 2026 aplicó la regla a las coaliciones: primero van los del propio partido, y los de otro partido coaligado solo si el suyo no tiene candidatos y lo deja expresamente en libertad [16].
 
-**Precedente en Sitionuevo.** Según esa sentencia, Alfredo Antonio Navarro Manga fue elegido alcalde con aval del Partido Demócrata Colombiano, y la demanda le reprochó apoyar a aspirantes al concejo del Centro Democrático. El Tribunal del Magdalena negó la nulidad (10-jul-2024), la Sección Quinta anuló la elección (7-nov-2024) y la Corte declaró improcedente la tutela de ciudadanos ajenos al proceso [16]. La nueva elección se fijó para el 19-abr-2026 [2].
+**Precedente en Sitionuevo.** Según esa sentencia, Alfredo Antonio Navarro Manga fue elegido alcalde con aval del Partido Demócrata Colombiano, y la demanda le reprochó apoyar a aspirantes al concejo del Centro Democrático. El Tribunal del Magdalena negó la nulidad (10-jul-2024), la Sección Quinta anuló la elección (7-nov-2024) y la Corte declaró improcedente la tutela de ciudadanos ajenos al proceso [16]. La nulidad quedó en firme el 22-ene-2026 [35]. En la atípica del 19-abr-2026 Navarro volvió a ganar, esta vez con aval del Partido Conservador: 9.027 votos (59,84 %, preconteo) frente a 5.744 (38,08 %) de Karen Gutiérrez, de la U [36][37].
+
+**Precedente del gobernador del Magdalena.** El 8-may-2025 el Consejo de Estado anuló la elección del gobernador Rafael Martínez (Fuerza Ciudadana) por doble militancia en la modalidad de apoyo: el 21-sep-2023, en un evento público en Santa Marta, pidió votar por dos candidatas de la U a la Asamblea y a un concejo cuando su partido tenía listas propias [38]. El fallo quedó en firme el 30-jul-2025 [39]; la gobernadora actual fue elegida en la atípica del 23-nov-2025 (ver [alternativas de partido](../electoral/alternativas-de-partido.md)).
 
 **Consultas y directivos.** Quien participa en una consulta no puede inscribirse luego por otro partido, y el resultado obliga [5]. Los directivos que aspiren por otro partido o por un GSC debían renunciar 12 meses antes, a más tardar el 31-jul-2026 [4].
 
 | Si es concejal elegido por el partido X y… | ¿Renuncia a la curul? | Estado |
 |---|---|---|
 | aspira con aval de X | No es necesaria [5][11][13] | Respaldo en jurisprudencia y conceptos |
-| aspira por otro partido | Debía renunciar con efectos a más tardar el 29-jun-2026 [4][15] | Vencido |
+| aspira por otro partido | Debía renunciar con efectos a más tardar el 29-jun-2026 [4][15] | Plazo vencido: viable solo si la renuncia surtió efectos a más tardar ese día (escenario A) |
 | aspira por una coalición que incluya a X, o por firmas | Sin respuesta en fuentes verificadas | Por verificar |
 
-> **Análisis.** Con lo verificado, la ruta de menor riesgo para un concejal es el aval de su mismo partido, sin renunciar a la curul. Ir por coalición o por firmas exige un concepto formal previo. El caso Sitionuevo muestra dos cosas: el riesgo dura hasta después de la elección, y dos instancias pueden valorar distinto la prueba del apoyo. Conviene tratar como riesgo cualquier respaldo público a candidatos de otros partidos, también en redes sociales.
+> **Análisis.** Con lo verificado, la ruta de menor riesgo es el aval de la U, que no depende de la fecha de la renuncia. Otro partido solo cabe en el escenario A; en el B, la coalición con la U o las firmas exigen un concepto formal previo. El caso Sitionuevo muestra dos cosas: el riesgo dura hasta después de la elección, y dos instancias pueden valorar distinto la prueba del apoyo. Durante 2027 conviene tratar como riesgo cualquier respaldo público, también en redes sociales, a candidatos de otros partidos a la Gobernación, la Asamblea o el Concejo.
 
 ## Formas de inscripción
 
@@ -109,11 +112,11 @@ Esta sección aplica si el aspirante es concejal de Tenerife en el período 2024
 | Exigencia propia | — | El acuerdo obliga: quien lo firma no puede inscribir ni apoyar a otro candidato, so pena de nulidad o revocatoria de la inscripción [4] | Firmas de al menos el 20 % del censo electoral (máximo 50.000) y póliza de seriedad [9] |
 
 - **Póliza de seriedad.** Su valor lo fija el CNE. Se hace efectiva si el candidato no obtiene la votación que da derecho a reposición, que en alcaldías es el 4 % de los votos válidos [4][9]. En 2023 fue de 15 SMMLV ($17.400.000) en municipios de 10.001 a 20.000 habitantes [17]. Tenerife tendrá 14.547 habitantes en 2027 [18]. El valor de 2027 no se ha fijado.
-- **Firmas.** Se calculan sobre el censo electoral, no sobre la población. Como referencia, el DANE proyecta 9.552 adultos en 2027 [19], pero el censo no se verificó. El procedimiento está en la Res. 12343 de 2026, que no se leyó [2].
+- **Firmas.** Se calculan sobre el censo electoral, no sobre la población. Como referencia, en las presidenciales de 2026 hubo 12.231 habilitados en Tenerife [40], lo que daría unas 2.447 firmas válidas (cálculo: 20 % de 12.231; ver [alternativas de partido](../electoral/alternativas-de-partido.md)). La cifra oficial dependerá del corte de censo que use la Registraduría; el procedimiento está en la Res. 12343 de 2026, que no se leyó [2]. Los 9.552 adultos que proyecta el DANE para 2027 [19] no sirven de base.
 - **Protocolo de género.** Toda organización que inscriba candidatos, incluidos los GSC, debe adoptar un protocolo contra la violencia hacia las mujeres en política. Se exige al inscribir (Ley 2453 de 2025) [20].
 - **Listas al concejo.** Las de cinco o más curules deben tener al menos 30 % de un género. Desde 2026, las de menos de cinco deben incluir al menos una mujer (Ley 2424 de 2024) [4]. El número de concejales lo fija la Res. 12461 de 2026, que no se leyó [2].
 
-> **Análisis.** El partido es la vía con menos trámites. Las firmas suman comité, recolección, verificación y póliza, y además el riesgo de doble militancia si el aspirante es concejal elegido por un partido. La coalición obliga a negociar antes de inscribir y limita los apoyos de cada firmante.
+> **Análisis.** El partido es la vía con menos trámites. Las firmas suman comité, recolección, verificación y póliza, y además, en el escenario B, el riesgo de doble militancia. La coalición obliga a negociar antes de inscribir y limita los apoyos de cada firmante.
 
 ## Programa de gobierno y voto programático
 
@@ -148,7 +151,7 @@ Esta sección aplica si el aspirante es concejal de Tenerife en el período 2024
 - **Sanciones.** Exceder el tope cuesta el cargo. En el caso de un alcalde lo decide la justicia contenciosa, a solicitud del CNE [4]. Además es delito (ver «Delitos electorales») [31].
 - **Referencias más recientes, no consultadas.** Res. CNE 483 de 2026 (topes de elecciones atípicas), 212 de 2025 (pólizas) y 205 de 2025 (reposición) [2].
 
-> **Análisis.** Con 9.552 adultos proyectados para 2027 [19], es probable que Tenerife esté en el rango de censo de hasta 25.000, pero hay que confirmarlo. Con valores de 2023, el tope era inferior a 200 SMMLV, así que no era obligatorio tener gerente ni cuenta única [4][17][25]. Hay que recalcularlo con los valores de 2027. Aun sin esa obligación, llevar la contabilidad de Cuentas Claras desde la inscripción ayuda a no exceder el tope.
+> **Análisis.** Con 12.231 habilitados en 2026 [40], es probable que Tenerife siga en el rango de censo de hasta 25.000 electores, pero hay que confirmarlo con el censo de 2027. Con valores de 2023, el tope era inferior a 200 SMMLV, así que no era obligatorio tener gerente ni cuenta única [4][17][25]. Hay que recalcularlo con los valores de 2027. Aun sin esa obligación, llevar la contabilidad de Cuentas Claras desde la inscripción ayuda a no exceder el tope.
 
 ## Propaganda y encuestas
 
@@ -227,7 +230,7 @@ Este documento ordena normas, fallos y conceptos públicos; no es un concepto ju
 ## Por verificar
 
 - **Resolución 12338.** Solo se leyó en un escaneo alojado por un medio, con el sello de la pág. 1 poco legible. Hay que cotejarla con el Diario Oficial 53672 o con registraduria.gov.co, que bloqueó el acceso automatizado.
-- **Censo electoral de 2027.** Se publica el 31-jul-2027. Falta saber qué corte usará la Registraduría para calcular las firmas (Res. 12343 de 2026). El censo define también el rango de tope.
+- **Censo electoral de 2027.** Se publica el 31-jul-2027. Falta saber qué corte usará la Registraduría para calcular las firmas (Res. 12343 de 2026). El censo define también el rango de tope. Mientras tanto, la referencia son los 12.231 habilitados de las presidenciales de 2026.
 - **Número de concejales para 2028–2031.** Está en la Res. 12461 de 2026, que no se abrió.
 - **Valores de 2027.** Faltan topes, pólizas, reposición, anticipos y el SMMLV (umbral de 200 SMMLV). Tampoco se leyeron las Res. CNE 483 y 487 de 2026 ni la 212 y la 205 de 2025.
 - **Reposición de 2026 ($3.342).** Hay que cotejarla con el Diario Oficial 53410 (25-feb-2026), porque la transcripción dice «2024».
@@ -235,12 +238,12 @@ Este documento ordena normas, fallos y conceptos públicos; no es un concepto ju
 - **CNE.** No se consultaron sus conceptos sobre concejales aspirantes. La suspensión del art. 48 de la Res. CNE 1197 de 2026 solo se vio en prensa.
 - **Empleados y contratistas.** No se verificó la ley estatutaria del art. 127 ni la sentencia que sustenta la nota del Senado. No hay reglas abiertas para contratistas.
 - **Textos y trámites pendientes.** No se leyeron la unificación del Consejo de Estado de 7-jun-2016 (exp. 2015-00051-00), la C-296 de 2026 completa ni las Res. 12342 y 12343 de 2026. Tampoco se verificó el trámite del PLE 074 después de septiembre de 2026.
-- **Aspirante.** No se verificó que «Encho» sea Edinson de Jesús Ledesma Marenco, ni si es concejal, ni por qué partido.
+- **Aspirante.** Identidad confirmada por el equipo (3-dic-2026). Fue elegido concejal por la U en 2019 y 2023 y, según el equipo, hoy no es concejal. Faltan las fechas de radicación y de efectos de su renuncia, la de su aceptación y si sigue afiliado a la U.
 
 ## Preguntas para el equipo de campaña
 
-1. ¿El aspirante es concejal en ejercicio de Tenerife? ¿Por qué partido fue elegido para 2024–2027 y sigue afiliado a él?
-2. Si aspira por otro partido, ¿renunció a la curul con efectos a más tardar el 29-jun-2026? ¿Tiene copia de la renuncia y de su aceptación?
+1. ¿Sigue afiliado a la U? ¿Ha renunciado por escrito al partido?
+2. ¿En qué fecha presentó la renuncia a la curul y en qué fecha surtió efectos: a más tardar el 29-jun-2026 (escenario A) o después (escenario B)? ¿Tiene copia de la carta con radicado y del acto de aceptación?
 3. ¿Qué vía usará: aval, coalición o firmas? ¿Cómo escogerá candidato el partido (consulta, encuesta o directivas)? Si hay consulta, ¿participará, sabiendo que el resultado lo obliga?
 4. Si va en coalición, ¿quiénes firmarían, cómo se repartiría la reposición y tendrá su partido candidatos propios al concejo?
 5. ¿Ha sido directivo de algún partido desde el 31-jul-2026?
@@ -253,7 +256,6 @@ Este documento ordena normas, fallos y conceptos públicos; no es un concepto ju
 12. ¿La organización que lo inscriba tiene listo el protocolo de violencia contra las mujeres en política?
 13. ¿Se publicarán encuestas? ¿Con qué firma registrada ante el CNE?
 14. Si queda segundo, ¿aceptaría la curul en el concejo?
-15. ¿Confirma el equipo que «Encho» es Edinson de Jesús Ledesma Marenco?
 
 ## Fuentes
 
@@ -291,3 +293,9 @@ Este documento ordena normas, fallos y conceptos públicos; no es un concepto ju
 32. Congreso de la República. Ley 1909 de 2018, Estatuto de la Oposición, art. 25 (Secretaría General del Senado). <http://www.secretariasenado.gov.co/senado/basedoc/ley_1909_2018.html>
 33. Corte Constitucional. Sentencia C-340 de 2024 (13-ago-2024), sobre el proyecto de Código Electoral. <https://www.corteconstitucional.gov.co/relatoria/2024/C-340-24.htm>
 34. Comisión Primera del Senado. Ponencia para primer debate del Proyecto de Ley Estatutaria 074 de 2026 Senado (sep-2026; Gaceta 984 de 2026). <https://www.comisionprimerasenado.com/documentos-pendientes-de-publicacion/ponencias-y-textos-aprobados/4756-ponencia-primer-debate-pl-074-26s/file>
+35. Semana. «Sitionuevo y Concepción vuelven a las urnas: por primera vez habrá identificación biométrica» (17-abr-2026). <https://www.semana.com/mejor-colombia/articulo/sitionuevo-y-concepcion-vuelven-a-las-urnas-por-primera-vez-habra-identificacion-biometrica/202636/>
+36. Hoy Diario del Magdalena. «Navarro regresa a la Alcaldía tras ganar elecciones atípicas», preconteo con el 100 % de las mesas (19-abr-2026). <https://hoydiariodelmagdalena.com.co/1275820/con-el-100-del-preconteo-navarro-se-impone-como-ganador-en-sitionuevo/>
+37. Opinión Caribe (Arnol Sarmiento). «Alfredo Navarro Manga es elegido nuevamente alcalde de Sitionuevo» (20-abr-2026). <https://www.opinioncaribe.com/2026/04/20/alfredo-navarro-manga-es-elegido-nuevamente-alcalde-de-sitionuevo/>
+38. El Espectador. «Consejo de Estado tumba la elección del gobernador del Magdalena, Rafael Alejandro Martínez» (8-may-2025). <https://www.elespectador.com/judicial/consejo-de-estado-tumba-la-eleccion-del-gobernador-del-magdalena-rafael-alejandro-martinez/>
+39. El Tiempo. «Consejo de Estado anula la elección de Rafael Martínez en Magdalena: presidente Gustavo Petro deberá encargar gobernador mientras convoca a elecciones», sobre la ejecutoria del fallo el 30-jul-2025 (31-jul-2025). <https://www.eltiempo.com/colombia/otras-ciudades/quedo-en-firme-fallo-del-consejo-de-estado-magdalena-quedo-sin-gobernador-tras-la-salida-de-rafael-martinez-3477302>
+40. colombia.com, con datos de la Registraduría. Primera vuelta presidencial 2026 en Tenerife, boletín 11, 40 de 40 mesas (31-may-2026). <https://www.colombia.com/elecciones/2026/resultados/primera-vuelta.aspx?C=P1&D=21&M=85>
